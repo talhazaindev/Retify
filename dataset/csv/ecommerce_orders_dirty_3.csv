@@ -1,0 +1,111 @@
+order_id|customer|ship_addr|items|gross_amount|currency|status|created_at|last_event|commentary
+ECOM-1000|Chen|742/A Kings Rd, London|SHMP-HERB*1|FACE-CRM*1|60.46USD|INR|cancelled|2024/11/12 23:30:00|manual hold|gift wrap | instrucciones en español
+ECOM-1001|Chen|Karachi Korangi warehouse|BIS-OATS*4|HUMMUS-PK*2|17.42|INR|pending|2024/11/11 23:30:00|manual hold|地址 second line missing
+ECOM-1002|Ayesha|Dubai Marina برج 2|TEA-MASALA*3|186.53|PKR|fraud_check|2024/11/22 11:30:00|NDR: घर पर नहीं|CSR noted duplicate from whatsapp
+ECOM-1003|Zara|São Paulo Rua 9|TEA-MASALA*3|56.67|AED|cancelled|2024/11/12 11:30:00|customer emailed|OCR of invoice had noise
+ECOM-1004|Ali|Karachi Korangi warehouse|COLA-500*2|SUGAR-1KG*1|132.55|USD|cancelled|2024/11/18 07:30:00|partial refund|gift wrap | instrucciones en español
+ECOM-1005|Chen|Karachi Korangi warehouse|COLA-500*2|SUGAR-1KG*1|41.66|AED|cancelled|2024/11/02 07:30:00|NDR: घर पर नहीं|CSR noted duplicate from whatsapp
+ECOM-1006|Ali|Karachi Korangi warehouse|TEA-MASALA*3|47.13|USD|cancelled|2024/11/14 22:30:00|manual hold|CSR noted duplicate from whatsapp
+ORD00007|Ali|742/A Kings Rd, London|BIS-OATS*4|HUMMUS-PK*2|94.71|EUR|paid|2024/11/25 00:30:00|partial refund|CSR noted duplicate from whatsapp
+ECOM-1008|Ayesha|Dubai Marina برج 2|SHMP-HERB*1|FACE-CRM*1|bundle:snacks|141.6|MXN|fraud_check|2024/11/13 07:30:00|manual hold|gift wrap | instrucciones en español
+ECOM-1009|Zara|LHR فेज5, PK|COLA-500*2|SUGAR-1KG*1|71.07|INR|packed|2024/11/12 05:30:00|NDR: घर पर नहीं|CSR noted duplicate from whatsapp
+ECOM-1010|Ayesha|742/A Kings Rd, London|SHMP-HERB*1|FACE-CRM*1|202.82|PKR|pending|2024/11/21 00:30:00|manual hold|gift wrap | instrucciones en español
+ORD00011|Ayesha|São Paulo Rua 9||COLA-500*2|SUGAR-1KG*1|144.47|INR|paid|2024/11/24 13:30:00|label_printed|gift wrap | instrucciones en español
+ORD00012|Guillermo|Karachi Korangi warehouse|COLA-500*2|SUGAR-1KG*1|109.62USD|MXN|paid|2024/11/13 18:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ORD00013|Zara|Karachi Korangi warehouse|COLA-500*2|SUGAR-1KG*1|139.72|USD|cancelled|2024/11/18 03:30:00|partial refund|CSR noted duplicate from whatsapp
+ECOM-1014|Miguel|Sector 18 Gurugram||BIS-OATS*4|HUMMUS-PK*2|18.28|PKR|cancelled|2024/11/12 12:30:00|manual hold|gift wrap | instrucciones en español
+ORD00015|Ali|Dubai Marina برج 2|BIS-OATS*4|HUMMUS-PK*2|bundle:snacks|173.7USD|MXN|paid|2024/11/15 16:30:00|manual hold|client insisted COD but paid card
+ORD00016|Guillermo|LHR فेज5, PK|COLA-500*2|SUGAR-1KG*1|193.57|AED|fraud_check|2024/11/08 10:30:00|label_printed|gift wrap | instrucciones en español
+ECOM-1017|Fatima|742/A Kings Rd, London||SHMP-HERB*1|FACE-CRM*1|197.85|AED|paid|2024/11/10 17:30:00|customer emailed|CSR noted duplicate from whatsapp
+ECOM-1018|Guillermo|Sector 18 Gurugram||BIS-OATS*4|HUMMUS-PK*2|110.43|PKR|paid|2024/11/20 23:30:00|label_printed|CSR noted duplicate from whatsapp
+ECOM-1019|Guillermo|Dubai Marina برج 2|BIS-OATS*4|HUMMUS-PK*2|bundle:bevrg|173.62|MXN|pending|2024/11/06 00:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ECOM-1020|Ali|Sector 18 Gurugram|TEA-MASALA*3|bundle:snacks|215.36|AED|packed|2024/11/04 07:30:00|partial refund|gift wrap | instrucciones en español
+ECOM-1021|Guillermo|Sector 18 Gurugram|BIS-OATS*4|HUMMUS-PK*2|bundle:snacks|12.45|INR|cancelled|2024/11/05 11:30:00|manual hold|gift wrap | instrucciones en español
+ECOM-1022|Ayesha|Sector 18 Gurugram|COLA-500*2|SUGAR-1KG*1|125.6|PKR|paid|2024/11/07 00:30:00|NDR: घर पर नहीं|地址 second line missing
+ECOM-1023|Guillermo|Sector 18 Gurugram||COLA-500*2|SUGAR-1KG*1|166.5USD|EUR|cancelled|2024/11/25 02:30:00|partial refund|地址 second line missing
+ORD00024|Chen|Dubai Marina برج 2|SHMP-HERB*1|FACE-CRM*1|105.8|USD|pending|2024/11/07 05:30:00|customer emailed|地址 second line missing
+ECOM-1025|Ayesha|São Paulo Rua 9|BIS-OATS*4|HUMMUS-PK*2|bundle:snacks|10.46|MXN|fraud_check|2024/11/03 06:30:00|partial refund|OCR of invoice had noise
+ORD00026|Zara|Karachi Korangi warehouse|SHMP-HERB*1|FACE-CRM*1|165.93|AED|packed|2024/11/18 06:30:00|manual hold|gift wrap | instrucciones en español
+ECOM-1027|Guillermo|742/A Kings Rd, London|TEA-MASALA*3|bundle:bevrg|19.77|MXN|packed|2024/11/21 08:30:00|NDR: घर पर नहीं|client insisted COD but paid card
+ECOM-1028|Zara|Karachi Korangi warehouse|COLA-500*2|SUGAR-1KG*1|20.2|INR|cancelled|2024/11/04 22:30:00|manual hold|地址 second line missing
+ECOM-1029|Ali|Karachi Korangi warehouse|TEA-MASALA*3|90.78|MXN|pending|2024/11/14 22:30:00|NDR: घर पर नहीं|OCR of invoice had noise
+ECOM-1030|Zara|742/A Kings Rd, London|BIS-OATS*4|HUMMUS-PK*2|196.15|MXN|packed|2024/11/13 05:30:00|partial refund|CSR noted duplicate from whatsapp
+ECOM-1031|Chen|São Paulo Rua 9|TEA-MASALA*3|37.86|PKR|packed|2024/11/03 11:30:00|customer emailed|gift wrap | instrucciones en español
+ECOM-1032|टेस्‍ट|São Paulo Rua 9|TEA-MASALA*3|98.7USD|USD|paid|2024/11/10 08:30:00|manual hold|gift wrap | instrucciones en español
+ORD00033|Zara|Sector 18 Gurugram|TEA-MASALA*3|bundle:snacks|155.02|INR|paid|2024/11/11 07:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ECOM-1034|Miguel|São Paulo Rua 9||BIS-OATS*4|HUMMUS-PK*2|bundle:bevrg|155.52USD|EUR|cancelled|2024/11/08 20:30:00|customer emailed|地址 second line missing
+ECOM-1035|Miguel|Dubai Marina برج 2|BIS-OATS*4|HUMMUS-PK*2|201.41|MXN|fraud_check|2024/11/03 07:30:00|partial refund|CSR noted duplicate from whatsapp
+ECOM-1036|Chen|Karachi Korangi warehouse|SHMP-HERB*1|FACE-CRM*1|25.64|MXN|packed|2024/11/21 12:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ECOM-1037|Zara|742/A Kings Rd, London|TEA-MASALA*3|bundle:bevrg|159.03USD|PKR|fraud_check|2024/11/24 10:30:00|partial refund|OCR of invoice had noise
+ECOM-1038|Ayesha|LHR فेज5, PK|TEA-MASALA*3|210.97|INR|pending|2024/11/08 21:30:00|partial refund|地址 second line missing
+ECOM-1039|Miguel|São Paulo Rua 9||TEA-MASALA*3|71.65|INR|packed|2024/11/06 08:30:00|partial refund|gift wrap | instrucciones en español
+ECOM-1040|Miguel|São Paulo Rua 9||SHMP-HERB*1|FACE-CRM*1|153.34|USD|cancelled|2024/11/15 16:30:00|partial refund|OCR of invoice had noise
+ECOM-1041|Ayesha|Dubai Marina برج 2|BIS-OATS*4|HUMMUS-PK*2|72.25|AED|packed|2024/11/23 02:30:00|label_printed|CSR noted duplicate from whatsapp
+ECOM-1042|Fatima|São Paulo Rua 9|COLA-500*2|SUGAR-1KG*1|bundle:snacks|191.64|USD|pending|2024/11/03 16:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ORD00043|Guillermo|São Paulo Rua 9|TEA-MASALA*3|bundle:snacks|21.4|INR|paid|2024/11/02 02:30:00|manual hold|OCR of invoice had noise
+ECOM-1044|टेस्‍ट|Karachi Korangi warehouse|TEA-MASALA*3|bundle:snacks|122.32|INR|paid|2024/11/01 15:30:00|label_printed|gift wrap | instrucciones en español
+ECOM-1045|Chen|São Paulo Rua 9|TEA-MASALA*3|69.12|EUR|cancelled|2024/11/25 07:30:00|NDR: घर पर नहीं|CSR noted duplicate from whatsapp
+ORD00046|टेस्‍ट|Dubai Marina برج 2||TEA-MASALA*3|40.26|MXN|fraud_check|2024/11/26 03:30:00|partial refund|地址 second line missing
+ORD00047|टेस्‍ट|Dubai Marina برج 2|COLA-500*2|SUGAR-1KG*1|167.14|AED|pending|2024/11/09 00:30:00|partial refund|CSR noted duplicate from whatsapp
+ORD00048|Chen|742/A Kings Rd, London|COLA-500*2|SUGAR-1KG*1|bundle:snacks|188.79|INR|cancelled|2024/11/03 04:30:00|label_printed|OCR of invoice had noise
+ORD00049|Miguel|São Paulo Rua 9|BIS-OATS*4|HUMMUS-PK*2|85.0|PKR|paid|2024/11/14 11:30:00|partial refund|gift wrap | instrucciones en español
+ECOM-1050|Guillermo|Sector 18 Gurugram|TEA-MASALA*3|42.0|AED|cancelled|2024/11/19 10:30:00|label_printed|OCR of invoice had noise
+ORD00051|टेस्‍ट|Sector 18 Gurugram|TEA-MASALA*3|bundle:bevrg|194.36|AED|fraud_check|2024/11/05 20:30:00|partial refund|gift wrap | instrucciones en español
+ECOM-1052|Chen|742/A Kings Rd, London|SHMP-HERB*1|FACE-CRM*1|196.13USD|USD|paid|2024/11/04 23:30:00|label_printed|地址 second line missing
+ECOM-1053|Miguel|LHR فेज5, PK|TEA-MASALA*3|219.73|PKR|fraud_check|2024/11/09 21:30:00|manual hold|地址 second line missing
+ORD00054|Guillermo|Dubai Marina برج 2|COLA-500*2|SUGAR-1KG*1|115.46|INR|pending|2024/11/04 16:30:00|manual hold|client insisted COD but paid card
+ECOM-1055|Zara|São Paulo Rua 9||BIS-OATS*4|HUMMUS-PK*2|18.49|PKR|paid|2024/11/15 08:30:00|customer emailed|CSR noted duplicate from whatsapp
+ORD00056|Ayesha|Karachi Korangi warehouse|BIS-OATS*4|HUMMUS-PK*2|195.13USD|MXN|fraud_check|2024/11/22 05:30:00|partial refund|OCR of invoice had noise
+ORD00057|Zara|Karachi Korangi warehouse|BIS-OATS*4|HUMMUS-PK*2|147.2|INR|fraud_check|2024/11/10 13:30:00|manual hold|地址 second line missing
+ECOM-1058|Ayesha|Karachi Korangi warehouse|BIS-OATS*4|HUMMUS-PK*2|11.39|EUR|pending|2024/11/16 19:30:00|label_printed|地址 second line missing
+ORD00059|Zara|742/A Kings Rd, London|TEA-MASALA*3|181.56|EUR|fraud_check|2024/11/21 18:30:00|NDR: घर पर नहीं|client insisted COD but paid card
+ECOM-1060|टेस्‍ट|LHR فेज5, PK|SHMP-HERB*1|FACE-CRM*1|bundle:snacks|38.29|INR|pending|2024/11/24 05:30:00|manual hold|OCR of invoice had noise
+ECOM-1061|टेस्‍ट|Dubai Marina برج 2|COLA-500*2|SUGAR-1KG*1|162.87|USD|pending|2024/11/07 11:30:00|partial refund|client insisted COD but paid card
+ORD00062|टेस्‍ट|Dubai Marina برج 2|SHMP-HERB*1|FACE-CRM*1|182.3USD|MXN|packed|2024/11/15 08:30:00|manual hold|OCR of invoice had noise
+ECOM-1063|Ali|742/A Kings Rd, London|BIS-OATS*4|HUMMUS-PK*2|32.8|INR|cancelled|2024/11/20 05:30:00|partial refund|gift wrap | instrucciones en español
+ECOM-1064|Fatima|Dubai Marina برج 2|COLA-500*2|SUGAR-1KG*1|bundle:snacks|199.42|USD|cancelled|2024/11/04 08:30:00|NDR: घर पर नहीं|OCR of invoice had noise
+ECOM-1065|टेस्‍ट|742/A Kings Rd, London|BIS-OATS*4|HUMMUS-PK*2|90.06|MXN|packed|2024/11/22 10:30:00|NDR: घर पर नहीं|CSR noted duplicate from whatsapp
+ECOM-1066|Ali|Sector 18 Gurugram||BIS-OATS*4|HUMMUS-PK*2|11.15|USD|packed|2024/11/04 07:30:00|label_printed|地址 second line missing
+ECOM-1067|Ayesha|Karachi Korangi warehouse|TEA-MASALA*3|bundle:bevrg|146.83|INR|cancelled|2024/11/02 12:30:00|customer emailed|地址 second line missing
+ECOM-1068|Miguel|Karachi Korangi warehouse|BIS-OATS*4|HUMMUS-PK*2|bundle:bevrg|63.29|AED|cancelled|2024/11/20 17:30:00|label_printed|CSR noted duplicate from whatsapp
+ECOM-1069|Zara|LHR فेज5, PK|SHMP-HERB*1|FACE-CRM*1|175.08|INR|paid|2024/11/19 18:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ECOM-1070|Guillermo|Dubai Marina برج 2|BIS-OATS*4|HUMMUS-PK*2|bundle:bevrg|56.57USD|USD|cancelled|2024/11/09 12:30:00|partial refund|地址 second line missing
+ECOM-1071|Fatima|742/A Kings Rd, London|BIS-OATS*4|HUMMUS-PK*2|52.36|INR|fraud_check|2024/11/18 07:30:00|label_printed|地址 second line missing
+ECOM-1072|Zara|São Paulo Rua 9|COLA-500*2|SUGAR-1KG*1|147.55|USD|fraud_check|2024/11/09 13:30:00|customer emailed|client insisted COD but paid card
+ORD00073|Fatima|São Paulo Rua 9|COLA-500*2|SUGAR-1KG*1|125.41|INR|packed|2024/11/11 18:30:00|customer emailed|OCR of invoice had noise
+ECOM-1074|Guillermo|Karachi Korangi warehouse|COLA-500*2|SUGAR-1KG*1|95.5USD|USD|packed|2024/11/14 01:30:00|customer emailed|gift wrap | instrucciones en español
+ECOM-1075|Chen|São Paulo Rua 9|BIS-OATS*4|HUMMUS-PK*2|128.27|AED|cancelled|2024/11/06 23:30:00|partial refund|gift wrap | instrucciones en español
+ORD00076|टेस्‍ट|São Paulo Rua 9|SHMP-HERB*1|FACE-CRM*1|58.29|AED|packed|2024/11/03 18:30:00|label_printed|OCR of invoice had noise
+ORD00077|Ayesha|LHR فेज5, PK|SHMP-HERB*1|FACE-CRM*1|84.24|AED|pending|2024/11/18 12:30:00|NDR: घर पर नहीं|CSR noted duplicate from whatsapp
+ORD00078|Chen|742/A Kings Rd, London||SHMP-HERB*1|FACE-CRM*1|bundle:snacks|185.63|USD|paid|2024/11/23 06:30:00|NDR: घर पर नहीं|地址 second line missing
+ECOM-1079|Fatima|Karachi Korangi warehouse|TEA-MASALA*3|113.39|INR|fraud_check|2024/11/05 16:30:00|manual hold|地址 second line missing
+ORD00080|Zara|LHR فेज5, PK|BIS-OATS*4|HUMMUS-PK*2|123.56|EUR|pending|2024/11/07 02:30:00|label_printed|地址 second line missing
+ECOM-1081|Fatima|São Paulo Rua 9|SHMP-HERB*1|FACE-CRM*1|31.16|AED|pending|2024/11/03 05:30:00|customer emailed|CSR noted duplicate from whatsapp
+ECOM-1082|Ayesha|Sector 18 Gurugram|SHMP-HERB*1|FACE-CRM*1|54.21|AED|fraud_check|2024/11/09 12:30:00|customer emailed|client insisted COD but paid card
+ORD00083|Miguel|LHR فेज5, PK|TEA-MASALA*3|126.62|PKR|pending|2024/11/20 05:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ECOM-1084|Ayesha|Karachi Korangi warehouse|TEA-MASALA*3|190.29USD|USD|pending|2024/11/24 01:30:00|manual hold|OCR of invoice had noise
+ECOM-1085|Guillermo|São Paulo Rua 9|TEA-MASALA*3|85.66|AED|fraud_check|2024/11/25 18:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ECOM-1086|Miguel|Dubai Marina برج 2|SHMP-HERB*1|FACE-CRM*1|69.77|INR|cancelled|2024/11/07 13:30:00|label_printed|client insisted COD but paid card
+ECOM-1087|Zara|742/A Kings Rd, London|TEA-MASALA*3|138.59|USD|paid|2024/11/19 17:30:00|customer emailed|CSR noted duplicate from whatsapp
+ECOM-1088|Chen|Dubai Marina برج 2|BIS-OATS*4|HUMMUS-PK*2|103.43|AED|packed|2024/11/04 09:30:00|NDR: घर पर नहीं|client insisted COD but paid card
+ECOM-1089|Zara|São Paulo Rua 9||SHMP-HERB*1|FACE-CRM*1|207.49|USD|pending|2024/11/19 12:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español
+ECOM-1090|Guillermo|Dubai Marina برج 2|COLA-500*2|SUGAR-1KG*1|bundle:bevrg|120.04|USD|fraud_check|2024/11/19 23:30:00|label_printed|client insisted COD but paid card
+ORD00091|Chen|Karachi Korangi warehouse|SHMP-HERB*1|FACE-CRM*1|bundle:snacks|16.0|AED|cancelled|2024/11/06 16:30:00|partial refund|OCR of invoice had noise
+ORD00092|Zara|Dubai Marina برج 2|BIS-OATS*4|HUMMUS-PK*2|143.53|INR|packed|2024/11/13 09:30:00|customer emailed|client insisted COD but paid card
+ECOM-1093|Guillermo|Sector 18 Gurugram|TEA-MASALA*3|42.7USD|INR|pending|2024/11/11 22:30:00|customer emailed|client insisted COD but paid card
+ECOM-1094|Guillermo|Karachi Korangi warehouse|TEA-MASALA*3|bundle:bevrg|177.57|USD|packed|2024/11/10 16:30:00|manual hold|client insisted COD but paid card
+ECOM-1095|Miguel|742/A Kings Rd, London|BIS-OATS*4|HUMMUS-PK*2|56.32USD|MXN|pending|2024/11/04 13:30:00|partial refund|OCR of invoice had noise
+ECOM-1096|Chen|Karachi Korangi warehouse|SHMP-HERB*1|FACE-CRM*1|48.31|MXN|cancelled|2024/11/07 07:30:00|customer emailed|地址 second line missing
+ECOM-1097|Zara|LHR فेज5, PK||COLA-500*2|SUGAR-1KG*1|bundle:snacks|69.24USD|EUR|paid|2024/11/16 16:30:00|label_printed|CSR noted duplicate from whatsapp
+ORD00098|टेस्‍ट|Sector 18 Gurugram|BIS-OATS*4|HUMMUS-PK*2|107.37|AED|paid|2024/11/20 09:30:00|label_printed|OCR of invoice had noise
+ORD00099|Guillermo|742/A Kings Rd, London|SHMP-HERB*1|FACE-CRM*1|62.52|USD|paid|2024/11/16 00:30:00|NDR: घर पर नहीं|client insisted COD but paid card
+ECOM-1100|Miguel|Karachi Korangi warehouse|COLA-500*2|SUGAR-1KG*1|216.24|MXN|fraud_check|2024/11/12 20:30:00|manual hold|gift wrap | instrucciones en español
+ECOM-1101|Ali|Sector 18 Gurugram|BIS-OATS*4|HUMMUS-PK*2|51.73|MXN|pending|2024/11/21 19:30:00|manual hold|client insisted COD but paid card
+ORD00102|Chen|Dubai Marina برج 2|COLA-500*2|SUGAR-1KG*1|61.05|INR|cancelled|2024/11/20 00:30:00|customer emailed|gift wrap | instrucciones en español
+ECOM-1103|Ayesha|São Paulo Rua 9|COLA-500*2|SUGAR-1KG*1|bundle:snacks|157.28|PKR|cancelled|2024/11/16 16:30:00|customer emailed|地址 second line missing
+ECOM-1104|Guillermo|São Paulo Rua 9|SHMP-HERB*1|FACE-CRM*1|bundle:bevrg|85.22USD|USD|cancelled|2024/11/07 22:30:00|partial refund|OCR of invoice had noise
+ECOM-1105|Zara|Dubai Marina برج 2|TEA-MASALA*3|108.36|INR|packed|2024/11/19 18:30:00|label_printed|地址 second line missing
+ORD00106|Chen|Dubai Marina برج 2|TEA-MASALA*3|172.94|MXN|pending|2024/11/25 19:30:00|partial refund|OCR of invoice had noise
+ORD00107|Ali|São Paulo Rua 9||BIS-OATS*4|HUMMUS-PK*2|bundle:bevrg|170.8USD|AED|fraud_check|2024/11/09 03:30:00|customer emailed|gift wrap | instrucciones en español
+ECOM-1108|Fatima|742/A Kings Rd, London|SHMP-HERB*1|FACE-CRM*1|52.44|USD|paid|2024/11/02 06:30:00|NDR: घर पर नहीं|client insisted COD but paid card
+ECOM-1109|Chen|LHR فेज5, PK|TEA-MASALA*3|bundle:snacks|12.75|MXN|cancelled|2024/11/23 05:30:00|NDR: घर पर नहीं|gift wrap | instrucciones en español

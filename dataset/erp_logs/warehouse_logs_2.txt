@@ -1,0 +1,65 @@
+24/11/2024 15:30;handover to 3PL;bin=G-24
+24/11/2024 15:42;worker note: español;wave#157
+24/11/2024 15:54;LPN duplicated;psi:24.7
+24/11/2024 16:06;handover to 3PL;bin=G-5
+24/11/2024 16:18;mismatch contra ERP;psi:18.8
+24/11/2024 16:30;mismatch contra ERP;wave#112
+24/11/2024 16:42;LPN duplicated;psi:27.9
+24/11/2024 16:54;handover to 3PL;case破
+24/11/2024 17:06;TEMP sensor drift;case破
+24/11/2024 17:18;worker note: español;bin=G-19
+24/11/2024 17:30;LPN duplicated;wave#136
+24/11/2024 17:42;TEMP sensor drift;SKU=SHMP-HERB
+24/11/2024 17:54;TEMP sensor drift;psi:14.1
+24/11/2024 18:06;TEMP sensor drift;psi:29.2
+24/11/2024 18:18;handover to 3PL;SKU=SUGAR-1KG
+24/11/2024 18:30;LPN duplicated;wave#173
+24/11/2024 18:42;handover to 3PL;SKU=SHMP-HERB
+24/11/2024 18:54;mismatch contra ERP;SKU=LAYS-CRV
+24/11/2024 19:06;TEMP sensor drift;bin=G-24
+24/11/2024 19:18;forklift scan misread;psi:16.5
+24/11/2024 19:30;LPN duplicated;SKU=TEA-MASALA
+24/11/2024 19:42;mismatch contra ERP;psi:18.7
+24/11/2024 19:54;LPN duplicated;SKU=SUGAR-1KG
+24/11/2024 20:06;mismatch contra ERP;case破
+24/11/2024 20:18;mismatch contra ERP;case破
+24/11/2024 20:30;mismatch contra ERP;SKU=BIS-OATS
+24/11/2024 20:42;handover to 3PL;psi:11.3
+24/11/2024 20:54;handover to 3PL;bin=G-23
+24/11/2024 21:06;handover to 3PL;bin=G-21
+24/11/2024 21:18;worker note: español;bin=G-29
+24/11/2024 21:30;mismatch contra ERP;bin=G-16
+24/11/2024 21:42;handover to 3PL;bin=G-10
+24/11/2024 21:54;worker note: español;SKU=BIS-OATS
+24/11/2024 22:06;TEMP sensor drift;wave#184
+24/11/2024 22:18;mismatch contra ERP;wave#161
+24/11/2024 22:30;handover to 3PL;bin=G-22
+24/11/2024 22:42;handover to 3PL;psi:18.2
+24/11/2024 22:54;LPN duplicated;wave#140
+24/11/2024 23:06;worker note: español;case破
+24/11/2024 23:18;LPN duplicated;psi:18.2
+24/11/2024 23:30;TEMP sensor drift;psi:12.2
+24/11/2024 23:42;handover to 3PL;SKU=HUMMUS-PK
+24/11/2024 23:54;worker note: español;bin=G-25
+25/11/2024 00:06;handover to 3PL;bin=G-21
+25/11/2024 00:18;handover to 3PL;case破
+25/11/2024 00:30;LPN duplicated;case破
+25/11/2024 00:42;handover to 3PL;psi:26.9
+25/11/2024 00:54;forklift scan misread;bin=G-26
+25/11/2024 01:06;LPN duplicated;case破
+25/11/2024 01:18;forklift scan misread;wave#115
+25/11/2024 01:30;mismatch contra ERP;SKU=FACE-CRM
+25/11/2024 01:42;forklift scan misread;wave#192
+25/11/2024 01:54;forklift scan misread;case破
+25/11/2024 02:06;forklift scan misread;bin=G-7
+25/11/2024 02:18;worker note: español;SKU=COLA-500
+25/11/2024 02:30;LPN duplicated;case破
+25/11/2024 02:42;worker note: español;psi:28.2
+25/11/2024 02:54;handover to 3PL;wave#102
+25/11/2024 03:06;LPN duplicated;SKU=LAYS-CRV
+25/11/2024 03:18;worker note: español;SKU=SUGAR-1KG
+25/11/2024 03:30;mismatch contra ERP;SKU=TEA-MASALA
+25/11/2024 03:42;forklift scan misread;SKU=SHMP-HERB
+25/11/2024 03:54;TEMP sensor drift;psi:20.5
+25/11/2024 04:06;TEMP sensor drift;bin=G-25
+25/11/2024 04:18;mismatch contra ERP;psi:10.7

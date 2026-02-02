@@ -1,0 +1,2889 @@
+[
+  {
+    "orderId": "ONESTACK-00000",
+    "channel": "web",
+    "status": "packed",
+    "placedAt": "2024-11-26T15:30:00",
+    "customer": {
+      "id": 198,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "Dubai",
+        "country": "IN"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "TEA-MASALA",
+        "qty": 2,
+        "unitPrice": 42.08,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00001",
+    "channel": "web",
+    "status": "packed",
+    "placedAt": "2024-11-26T12:30:00",
+    "customer": {
+      "id": 157,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "São Paulo",
+        "country": "BR"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 5,
+        "unitPrice": 46.6,
+        "promo": null,
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      },
+      {
+        "sku": "BIS-OATS",
+        "qty": 4,
+        "unitPrice": 23.79,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00002",
+    "channel": "marketplace",
+    "status": "pending",
+    "placedAt": "2024-11-26T09:30:00",
+    "customer": {
+      "id": 115,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "",
+        "phone": ""
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 4,
+        "unitPrice": 6.28,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00003",
+    "channel": "social",
+    "status": "pending",
+    "placedAt": "2024-11-26T06:30:00",
+    "customer": {
+      "id": 182,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Delhi",
+        "country": "IN"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 3,
+        "unitPrice": 29.03,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 750
+        }
+      },
+      {
+        "sku": "SHMP-HERB",
+        "qty": 4,
+        "unitPrice": 32.27,
+        "promo": null,
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00004",
+    "channel": "marketplace",
+    "status": "fraud_check",
+    "placedAt": "2024-11-26T03:30:00",
+    "customer": {
+      "id": 174,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "AE"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 5,
+        "unitPrice": 22.53,
+        "promo": null,
+        "attributes": {
+          "flavor": "",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "LAYS-CRV",
+        "qty": 5,
+        "unitPrice": 22.4,
+        "promo": null,
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00005",
+    "channel": "social",
+    "status": "paid",
+    "placedAt": "2024-11-26T00:30:00",
+    "customer": {
+      "id": 101,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "IN"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 4,
+        "unitPrice": 31.94,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "LAYS-CRV",
+        "qty": 5,
+        "unitPrice": 14.45,
+        "promo": null,
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00006",
+    "channel": "ivr",
+    "status": "pending",
+    "placedAt": "2024-11-25T21:30:00",
+    "customer": {
+      "id": 111,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Delhi",
+        "country": "PK"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "LAYS-CRV",
+        "qty": 2,
+        "unitPrice": 8.49,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 1,
+        "unitPrice": 12.04,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00007",
+    "channel": "ivr",
+    "status": "packed",
+    "placedAt": "2024-11-25T18:30:00",
+    "customer": {
+      "id": 193,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Delhi",
+        "country": "IN"
+      },
+      "method": "same-day"
+    },
+    "items": [
+      {
+        "sku": "COLA-500",
+        "qty": 4,
+        "unitPrice": 30.09,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "FACE-CRM",
+        "qty": 1,
+        "unitPrice": 18.02,
+        "promo": null,
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00008",
+    "channel": "social",
+    "status": "fraud_check",
+    "placedAt": "2024-11-25T15:30:00",
+    "customer": {
+      "id": 156,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "AE"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "LAYS-CRV",
+        "qty": 3,
+        "unitPrice": 44.86,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 4,
+        "unitPrice": 35.48,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00009",
+    "channel": "ivr",
+    "status": "paid",
+    "placedAt": "2024-11-25T12:30:00",
+    "customer": {
+      "id": 102,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 5,
+        "unitPrice": 11.95,
+        "promo": null,
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      },
+      {
+        "sku": "SHMP-HERB",
+        "qty": 5,
+        "unitPrice": 25.62,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00010",
+    "channel": "app",
+    "status": "paid",
+    "placedAt": "2024-11-25T09:30:00",
+    "customer": {
+      "id": 126,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "IN"
+      },
+      "method": "express"
+    },
+    "items": {
+      "single": {
+        "sku": "SUGAR-1KG",
+        "qty": 4,
+        "unitPrice": 14.38,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 250
+        }
+      }
+    },
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00011",
+    "channel": "ivr",
+    "status": "pending",
+    "placedAt": "2024-11-25T06:30:00",
+    "customer": {
+      "id": 110,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Dubai",
+        "country": "AE"
+      },
+      "method": "same-day"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 4,
+        "unitPrice": 38.92,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00012",
+    "channel": "web",
+    "status": "pending",
+    "placedAt": "2024-11-25T03:30:00",
+    "customer": {
+      "id": 173,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Lahore",
+        "country": "BR"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 1,
+        "unitPrice": 23.24,
+        "promo": null,
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 4,
+        "unitPrice": 49.13,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00013",
+    "channel": "marketplace",
+    "status": "paid",
+    "placedAt": "2024-11-25T00:30:00",
+    "customer": {
+      "id": 104,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Dubai",
+        "country": "BR"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "FACE-CRM",
+        "qty": 4,
+        "unitPrice": 32.91,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00014",
+    "channel": "ivr",
+    "status": "packed",
+    "placedAt": "2024-11-24T21:30:00",
+    "customer": {
+      "id": 191,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "São Paulo",
+        "country": "AE"
+      },
+      "method": "same-day"
+    },
+    "items": {
+      "single": {
+        "sku": "SHMP-HERB",
+        "qty": 1,
+        "unitPrice": 3.34,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      }
+    },
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00015",
+    "channel": "social",
+    "status": "packed",
+    "placedAt": "2024-11-24T18:30:00",
+    "customer": {
+      "id": 171,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "IN"
+      },
+      "method": "same-day"
+    },
+    "items": {
+      "single": {
+        "sku": "BIS-OATS",
+        "qty": 1,
+        "unitPrice": 9.03,
+        "promo": "flash",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    },
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00016",
+    "channel": "app",
+    "status": "packed",
+    "placedAt": "2024-11-24T15:30:00",
+    "customer": {
+      "id": 147,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "São Paulo",
+        "country": "BR"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 4,
+        "unitPrice": 8.21,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00017",
+    "channel": "web",
+    "status": "paid",
+    "placedAt": "2024-11-24T12:30:00",
+    "customer": {
+      "id": 153,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Delhi",
+        "country": "IN"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 1,
+        "unitPrice": 39.98,
+        "promo": "ramadan",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      },
+      {
+        "sku": "TEA-MASALA",
+        "qty": 3,
+        "unitPrice": 12.35,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00018",
+    "channel": "web",
+    "status": "packed",
+    "placedAt": "2024-11-24T09:30:00",
+    "customer": {
+      "id": 180,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 3,
+        "unitPrice": 6.29,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 5,
+        "unitPrice": 4.2,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00019",
+    "channel": "ivr",
+    "status": "packed",
+    "placedAt": "2024-11-24T06:30:00",
+    "customer": {
+      "id": 141,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "São Paulo",
+        "country": "IN"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "COLA-500",
+        "qty": 3,
+        "unitPrice": 39.76,
+        "promo": "ramadan",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00020",
+    "channel": "app",
+    "status": "fraud_check",
+    "placedAt": "2024-11-24T03:30:00",
+    "customer": {
+      "id": 152,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "LAYS-CRV",
+        "qty": 5,
+        "unitPrice": 10.07,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00021",
+    "channel": "social",
+    "status": "paid",
+    "placedAt": "2024-11-24T00:30:00",
+    "customer": {
+      "id": 152,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Lahore",
+        "country": "PK"
+      },
+      "method": "bike"
+    },
+    "items": {
+      "single": {
+        "sku": "FACE-CRM",
+        "qty": 1,
+        "unitPrice": 4.49,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "",
+          "size_ml": "1L"
+        }
+      }
+    },
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00022",
+    "channel": "social",
+    "status": "fraud_check",
+    "placedAt": "2024-11-23T21:30:00",
+    "customer": {
+      "id": 180,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": "missing",
+    "items": {
+      "single": {
+        "sku": "SUGAR-1KG",
+        "qty": 2,
+        "unitPrice": 19.92,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": "1L"
+        }
+      }
+    },
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00023",
+    "channel": "web",
+    "status": "pending",
+    "placedAt": "2024-11-23T18:30:00",
+    "customer": {
+      "id": 152,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Karachi",
+        "country": "PK"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "TEA-MASALA",
+        "qty": 4,
+        "unitPrice": 12.12,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 500
+        }
+      },
+      {
+        "sku": "BIS-OATS",
+        "qty": 3,
+        "unitPrice": 13.8,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 1,
+        "unitPrice": 45.87,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00024",
+    "channel": "ivr",
+    "status": "pending",
+    "placedAt": "2024-11-23T15:30:00",
+    "customer": {
+      "id": 100,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Lahore",
+        "country": "IN"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 4,
+        "unitPrice": 10.5,
+        "promo": null,
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 750
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 4,
+        "unitPrice": 2.45,
+        "promo": null,
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      },
+      {
+        "sku": "TEA-MASALA",
+        "qty": 2,
+        "unitPrice": 13.24,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00025",
+    "channel": "marketplace",
+    "status": "cancelled",
+    "placedAt": "2024-11-23T12:30:00",
+    "customer": {
+      "id": 152,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "São Paulo",
+        "country": "PK"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 1,
+        "unitPrice": 30.23,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 5,
+        "unitPrice": 36.99,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "TEA-MASALA",
+        "qty": 5,
+        "unitPrice": 44.39,
+        "promo": null,
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00026",
+    "channel": "social",
+    "status": "paid",
+    "placedAt": "2024-11-23T09:30:00",
+    "customer": {
+      "id": 175,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "Delhi",
+        "country": "AE"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 3,
+        "unitPrice": 5.93,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 750
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 2,
+        "unitPrice": 9.9,
+        "promo": "bogo",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00027",
+    "channel": "ivr",
+    "status": "paid",
+    "placedAt": "2024-11-23T06:30:00",
+    "customer": {
+      "id": 137,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "AE"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 1,
+        "unitPrice": 32.02,
+        "promo": null,
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "FACE-CRM",
+        "qty": 3,
+        "unitPrice": 44.72,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "BIS-OATS",
+        "qty": 1,
+        "unitPrice": 16.47,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00028",
+    "channel": "app",
+    "status": "pending",
+    "placedAt": "2024-11-23T03:30:00",
+    "customer": {
+      "id": 105,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "BR"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "LAYS-CRV",
+        "qty": 3,
+        "unitPrice": 33.24,
+        "promo": null,
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 1,
+        "unitPrice": 6.93,
+        "promo": null,
+        "attributes": {
+          "flavor": "",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "SHMP-HERB",
+        "qty": 5,
+        "unitPrice": 14.3,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00029",
+    "channel": "social",
+    "status": "cancelled",
+    "placedAt": "2024-11-23T00:30:00",
+    "customer": {
+      "id": 176,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": "missing",
+    "items": {
+      "single": {
+        "sku": "COLA-500",
+        "qty": 5,
+        "unitPrice": 30.15,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 330
+        }
+      }
+    },
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00030",
+    "channel": "social",
+    "status": "pending",
+    "placedAt": "2024-11-22T21:30:00",
+    "customer": {
+      "id": 151,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "Karachi",
+        "country": "BR"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 4,
+        "unitPrice": 31.95,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00031",
+    "channel": "marketplace",
+    "status": "paid",
+    "placedAt": "2024-11-22T18:30:00",
+    "customer": {
+      "id": 102,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Dubai",
+        "country": "BR"
+      },
+      "method": "same-day"
+    },
+    "items": [
+      {
+        "sku": "COLA-500",
+        "qty": 1,
+        "unitPrice": 11.56,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "SHMP-HERB",
+        "qty": 3,
+        "unitPrice": 42.68,
+        "promo": "ramadan",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00032",
+    "channel": "ivr",
+    "status": "cancelled",
+    "placedAt": "2024-11-22T15:30:00",
+    "customer": {
+      "id": 126,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "FACE-CRM",
+        "qty": 1,
+        "unitPrice": 7.69,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 3,
+        "unitPrice": 30.78,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "TEA-MASALA",
+        "qty": 2,
+        "unitPrice": 17.73,
+        "promo": null,
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00033",
+    "channel": "web",
+    "status": "fraud_check",
+    "placedAt": "2024-11-22T12:30:00",
+    "customer": {
+      "id": 156,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Karachi",
+        "country": "IN"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 4,
+        "unitPrice": 24.74,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 4,
+        "unitPrice": 43.43,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      },
+      {
+        "sku": "FACE-CRM",
+        "qty": 5,
+        "unitPrice": 9.55,
+        "promo": "bogo",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00034",
+    "channel": "web",
+    "status": "fraud_check",
+    "placedAt": "2024-11-22T09:30:00",
+    "customer": {
+      "id": 129,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Karachi",
+        "country": "AE"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 3,
+        "unitPrice": 20.35,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "LAYS-CRV",
+        "qty": 3,
+        "unitPrice": 45.27,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00035",
+    "channel": "app",
+    "status": "cancelled",
+    "placedAt": "2024-11-22T06:30:00",
+    "customer": {
+      "id": 129,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "",
+        "phone": ""
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "TEA-MASALA",
+        "qty": 2,
+        "unitPrice": 35.87,
+        "promo": "ramadan",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      },
+      {
+        "sku": "TEA-MASALA",
+        "qty": 3,
+        "unitPrice": 41.47,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "COLA-500",
+        "qty": 4,
+        "unitPrice": 33.4,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 330
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00036",
+    "channel": "ivr",
+    "status": "packed",
+    "placedAt": "2024-11-22T03:30:00",
+    "customer": {
+      "id": 173,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Karachi",
+        "country": "IN"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "COLA-500",
+        "qty": 3,
+        "unitPrice": 8.67,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 3,
+        "unitPrice": 12.82,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "COLA-500",
+        "qty": 5,
+        "unitPrice": 39.7,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00037",
+    "channel": "ivr",
+    "status": "paid",
+    "placedAt": "2024-11-22T00:30:00",
+    "customer": {
+      "id": 158,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "São Paulo",
+        "country": "IN"
+      },
+      "method": "same-day"
+    },
+    "items": [
+      {
+        "sku": "LAYS-CRV",
+        "qty": 2,
+        "unitPrice": 7.01,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "SHMP-HERB",
+        "qty": 2,
+        "unitPrice": 5.34,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00038",
+    "channel": "social",
+    "status": "pending",
+    "placedAt": "2024-11-21T21:30:00",
+    "customer": {
+      "id": 177,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "FACE-CRM",
+        "qty": 2,
+        "unitPrice": 8.24,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00039",
+    "channel": "web",
+    "status": "fraud_check",
+    "placedAt": "2024-11-21T18:30:00",
+    "customer": {
+      "id": 182,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Lahore",
+        "country": "AE"
+      },
+      "method": "same-day"
+    },
+    "items": [
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 5,
+        "unitPrice": 44.2,
+        "promo": "flash",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00040",
+    "channel": "app",
+    "status": "fraud_check",
+    "placedAt": "2024-11-21T15:30:00",
+    "customer": {
+      "id": 126,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "Karachi",
+        "country": "IN"
+      },
+      "method": "same-day"
+    },
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 5,
+        "unitPrice": 6.59,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "TEA-MASALA",
+        "qty": 1,
+        "unitPrice": 35.51,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 750
+        }
+      },
+      {
+        "sku": "LAYS-CRV",
+        "qty": 3,
+        "unitPrice": 5.67,
+        "promo": null,
+        "attributes": {
+          "flavor": "",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00041",
+    "channel": "web",
+    "status": "paid",
+    "placedAt": "2024-11-21T12:30:00",
+    "customer": {
+      "id": 170,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": "missing",
+    "items": {
+      "single": {
+        "sku": "TEA-MASALA",
+        "qty": 1,
+        "unitPrice": 36.04,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 750
+        }
+      }
+    },
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00042",
+    "channel": "social",
+    "status": "pending",
+    "placedAt": "2024-11-21T09:30:00",
+    "customer": {
+      "id": 131,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "Karachi",
+        "country": "IN"
+      },
+      "method": "express"
+    },
+    "items": {
+      "single": {
+        "sku": "FACE-CRM",
+        "qty": 2,
+        "unitPrice": 5.72,
+        "promo": null,
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      }
+    },
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00043",
+    "channel": "app",
+    "status": "packed",
+    "placedAt": "2024-11-21T06:30:00",
+    "customer": {
+      "id": 126,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "",
+        "phone": ""
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 2,
+        "unitPrice": 4.11,
+        "promo": null,
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00044",
+    "channel": "web",
+    "status": "pending",
+    "placedAt": "2024-11-21T03:30:00",
+    "customer": {
+      "id": 152,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Lahore",
+        "country": "AE"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "FACE-CRM",
+        "qty": 2,
+        "unitPrice": 24.02,
+        "promo": null,
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": "pos_blob",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00045",
+    "channel": "app",
+    "status": "packed",
+    "placedAt": "2024-11-21T00:30:00",
+    "customer": {
+      "id": 110,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 3,
+        "unitPrice": 10.42,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "BIS-OATS",
+        "qty": 4,
+        "unitPrice": 26.53,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "COLA-500",
+        "qty": 2,
+        "unitPrice": 3.02,
+        "promo": null,
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00046",
+    "channel": "app",
+    "status": "cancelled",
+    "placedAt": "2024-11-20T21:30:00",
+    "customer": {
+      "id": 180,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": ""
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 3,
+        "unitPrice": 8.44,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": "1L"
+        }
+      },
+      {
+        "sku": "FACE-CRM",
+        "qty": 3,
+        "unitPrice": 38.03,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 500
+        }
+      },
+      {
+        "sku": "COLA-500",
+        "qty": 2,
+        "unitPrice": 40.47,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00047",
+    "channel": "app",
+    "status": "cancelled",
+    "placedAt": "2024-11-20T18:30:00",
+    "customer": {
+      "id": 122,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Lahore",
+        "country": "IN"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 5,
+        "unitPrice": 5.75,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00048",
+    "channel": "app",
+    "status": "fraud_check",
+    "placedAt": "2024-11-20T15:30:00",
+    "customer": {
+      "id": 148,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Delhi",
+        "country": "IN"
+      },
+      "method": "express"
+    },
+    "items": {
+      "single": {
+        "sku": "SHMP-HERB",
+        "qty": 4,
+        "unitPrice": 23.19,
+        "promo": "flash",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      }
+    },
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00049",
+    "channel": "social",
+    "status": "fraud_check",
+    "placedAt": "2024-11-20T12:30:00",
+    "customer": {
+      "id": 149,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Karachi",
+        "country": "PK"
+      },
+      "method": "same-day"
+    },
+    "items": [
+      {
+        "sku": "COLA-500",
+        "qty": 1,
+        "unitPrice": 43.36,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00050",
+    "channel": "social",
+    "status": "cancelled",
+    "placedAt": "2024-11-20T09:30:00",
+    "customer": {
+      "id": 190,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "mix@example.com",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Dubai",
+        "country": "IN"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 5,
+        "unitPrice": 36.04,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 750
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 2,
+        "unitPrice": 24.93,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "BIS-OATS",
+        "qty": 2,
+        "unitPrice": 14.21,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00051",
+    "channel": "social",
+    "status": "packed",
+    "placedAt": "2024-11-20T06:30:00",
+    "customer": {
+      "id": 153,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Plot 18 I9",
+        "city": "São Paulo",
+        "country": "AE"
+      },
+      "method": "bike"
+    },
+    "items": {
+      "single": {
+        "sku": "FACE-CRM",
+        "qty": 1,
+        "unitPrice": 7.25,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      }
+    },
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "manual",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00052",
+    "channel": "social",
+    "status": "paid",
+    "placedAt": "2024-11-20T03:30:00",
+    "customer": {
+      "id": 101,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Lahore",
+        "country": "PK"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 2,
+        "unitPrice": 11.65,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      },
+      {
+        "sku": "FACE-CRM",
+        "qty": 4,
+        "unitPrice": 32.09,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "FACE-CRM",
+        "qty": 1,
+        "unitPrice": 15.28,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": "1L"
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00053",
+    "channel": "marketplace",
+    "status": "fraud_check",
+    "placedAt": "2024-11-20T00:30:00",
+    "customer": {
+      "id": 112,
+      "full_name": "Ayesha Khan",
+      "contacts": {
+        "email": "",
+        "phone": ""
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Dubai",
+        "country": "PK"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 4,
+        "unitPrice": 38.33,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 500
+        }
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 3,
+        "unitPrice": 41.21,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00054",
+    "channel": "web",
+    "status": "cancelled",
+    "placedAt": "2024-11-19T21:30:00",
+    "customer": {
+      "id": 137,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Lahore",
+        "country": "PK"
+      },
+      "method": "bike"
+    },
+    "items": [
+      {
+        "sku": "BIS-OATS",
+        "qty": 5,
+        "unitPrice": 21.83,
+        "promo": "ramadan",
+        "attributes": [
+          "color:red",
+          "pack:family"
+        ]
+      },
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 1,
+        "unitPrice": 48.54,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "FACE-CRM",
+        "qty": 5,
+        "unitPrice": 40.11,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": {
+      "text": "broken pdf chunk"
+    },
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00055",
+    "channel": "marketplace",
+    "status": "pending",
+    "placedAt": "2024-11-19T18:30:00",
+    "customer": {
+      "id": 192,
+      "full_name": "Carlos Núñez",
+      "contacts": {
+        "email": "",
+        "phone": "+923001112233"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Dubai",
+        "country": "IN"
+      },
+      "method": "express"
+    },
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 4,
+        "unitPrice": 47.84,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "SHMP-HERB",
+        "qty": 1,
+        "unitPrice": 7.06,
+        "promo": null,
+        "attributes": {
+          "flavor": "lychee",
+          "size_ml": 500
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00056",
+    "channel": "web",
+    "status": "fraud_check",
+    "placedAt": "2024-11-19T15:30:00",
+    "customer": {
+      "id": 107,
+      "full_name": "Miguel / VIP",
+      "contacts": {
+        "email": "vip@correo.mx",
+        "phone": ""
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "HUMMUS-PK",
+        "qty": 4,
+        "unitPrice": 45.69,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "",
+          "size_ml": 750
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 3,
+        "unitPrice": 7.55,
+        "promo": null,
+        "attributes": {
+          "flavor": "classic",
+          "size_ml": 250
+        }
+      },
+      {
+        "sku": "SUGAR-1KG",
+        "qty": 1,
+        "unitPrice": 29.5,
+        "promo": "ramadan",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "robot",
+      "handoff": {
+        "eta": "4h"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00057",
+    "channel": "ivr",
+    "status": "cancelled",
+    "placedAt": "2024-11-19T12:30:00",
+    "customer": {
+      "id": 180,
+      "full_name": "李 雷",
+      "contacts": {
+        "email": "",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "Unit 14b, Av Paulista",
+        "city": "Delhi",
+        "country": "PK"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 3,
+        "unitPrice": 42.19,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "mint",
+          "size_ml": 330
+        }
+      },
+      {
+        "sku": "SHMP-HERB",
+        "qty": 1,
+        "unitPrice": 30.75,
+        "promo": "bogo",
+        "attributes": {
+          "flavor": "",
+          "size_ml": 250
+        }
+      }
+    ],
+    "raw_source": "api-v2",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00058",
+    "channel": "ivr",
+    "status": "cancelled",
+    "placedAt": "2024-11-19T09:30:00",
+    "customer": {
+      "id": 143,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "",
+        "phone": "971-55-123"
+      }
+    },
+    "shipping": {
+      "address": {
+        "line1": "House 10, شارع الملك",
+        "city": "Delhi",
+        "country": "PK"
+      },
+      "method": "standard"
+    },
+    "items": [
+      {
+        "sku": "COLA-500",
+        "qty": 2,
+        "unitPrice": 43.13,
+        "promo": "flash",
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 330
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "time": "pending"
+      }
+    }
+  },
+  {
+    "orderId": "ONESTACK-00059",
+    "channel": "ivr",
+    "status": "pending",
+    "placedAt": "2024-11-19T06:30:00",
+    "customer": {
+      "id": 156,
+      "full_name": "سعدہ یوسف",
+      "contacts": {
+        "email": "ayesha@crm.pk",
+        "phone": "(212)555-1212"
+      }
+    },
+    "shipping": "missing",
+    "items": [
+      {
+        "sku": "SHMP-HERB",
+        "qty": 3,
+        "unitPrice": 38.11,
+        "promo": null,
+        "attributes": {
+          "flavor": "peri",
+          "size_ml": 750
+        }
+      }
+    ],
+    "raw_source": "ocr",
+    "fulfillment": {
+      "packedBy": "3PL",
+      "handoff": {
+        "courier": "DXB-van"
+      }
+    }
+  }
+]

@@ -1,0 +1,129 @@
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Data directories (uploads, processed files, models, cache)
+backend/data/
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Model cache and indexes
+*.pkl
+*.faiss
+*.h5
+*.ckpt
+*.pt
+*.pth
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Node modules (frontend)
+node_modules/
+frontend/node_modules/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+
+data/cleaned_results_files/
+CODEBASE_REVIEW.md
+PHASE1_IMPLEMENTATION.md
+PHASE2_IMPLEMENTATION.md
+PHASE3_IMPLEMENTATION.md
+STAGE_VERIFICATION.md
+BUG_FIX_ISSUE_MATCHING.md
+BUG_FIX_NO_FIXES_APPLIED.md
+COMPLIANCE_BEFORE_AFTER.md
+COMPLIANCE_MODE_IMPLEMENTATION.md
+QUICK_START_COMPLIANCE.md
+TEST_RESULTS_SUMMARY.md
+VALIDATION_EXECUTIVE_SUMMARY.md
+VALIDATION_REPORT.md
+RELATIONSHIP_RESULTS_VISUAL.md
+RELATIONSHIP_STAGE_VALIDATION_SUMMARY.md
+RELATIONSHIP_VALIDATION_REPORT.md
+STAGE3_RELATIONSHIP_REVIEW.md
+RELATIONSHIP_QUICK_REFERENCE.md
+MEMORY_REFRESH_FOR_STAGE5.md
+PHASE1_IMPLEMENTATION_SUMMARY.md
+PHASE2_IMPLEMENTATION_SUMMARY.md
+PHASE3_IMPLEMENTATION_SUMMARY.md
+PHASE4_IMPLEMENTATION_SUMMARY.md
+PHASE5_IMPLEMENTATION_SUMMARY.md
+PROCESSING_IMPLEMENTATION_COMPLETE.md
+FRONTEND_INTEGRATION_SUMMARY.md
+COMPREHENSIVE_CODEBASE_REVIEW.md
+DOMAIN_DISCOVERY_DEBUG.md
+EVALUATION_IMPLEMENTATION_SUMMARY.md
+EVALUATION_SYSTEM_DOCUMENTATION.md
+EVALUATION_TECHNIQUES.md
+EVALUATION_TESTING_GUIDE.md
+PHASE7_COMPLETION_SUMMARY.md
+image/
+CODEBASE_REVIEW_DETAILED.md
+DIAGNOSIS_Guide.md
+PROCESSING_Guide.md
+RELATIONSHIP_Guide.md
+RESULTS_Guide.md

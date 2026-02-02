@@ -1,0 +1,71 @@
+interaction_id|contact_ref|channel|payload|ts|agent|sentiment?
+IX-1000|MID-0001|ivr|ocr mail upload|2024-11-26 15:30|Miguel|neg
+IX-1001|MID-0053|wa|sms bounce; email mismatch|2024-11-26 15:13|سہیل|neu
+IX-1002|MID-0031|wa|manual merge suggested|2024-11-26 14:56|Miguel|neg
+IX-1003|MID-0060|visit|manual merge suggested|2024-11-26 14:39|سہیل|?
+IX-1004|MID-0006|email|ocr mail upload|2024-11-26 14:22|سہیل|neu
+IX-1005|MID-0009|visit|support ticket: delayed order|2024-11-26 14:05|Miguel|neu
+IX-1006|MID-0026|visit|ocr mail upload|2024-11-26 13:48|System|neg
+IX-1007|MID-0021|ivr|sms bounce; email mismatch|2024-11-26 13:31|bot|neg
+IX-1008|MID-0038|visit|chat in urdu: براہ کرم اپڈیٹ کریں|2024-11-26 13:14|System|pos
+IX-1009|MID-0046|ivr|ocr mail upload|2024-11-26 12:57|System|neu
+IX-1010|MID-0004|ivr|chat in urdu: براہ کرم اپڈیٹ کریں|2024-11-26 12:40|csr-fatima|?
+IX-1011|MID-0015|ivr|support ticket: delayed order|2024-11-26 12:23|سہیل|?
+IX-1012|MID-0040|wa|ocr mail upload|2024-11-26 12:06|Miguel|neu
+IX-1013|MID-0036|portal|sms bounce; email mismatch|2024-11-26 11:49|Miguel|neu
+IX-1014|MID-0050|wa|chat in urdu: براہ کرم اپڈیٹ کریں|2024-11-26 11:32|csr-fatima|neu
+IX-1015|MID-0052|portal|manual merge suggested|2024-11-26 11:15|csr-fatima|neg
+IX-1016|MID-0056|portal|ocr mail upload|2024-11-26 10:58|سہیل|?
+IX-1017|MID-0024|portal|support ticket: delayed order|2024-11-26 10:41|Miguel|pos
+IX-1018|MID-0033|ivr|ocr mail upload|2024-11-26 10:24|System|pos
+IX-1019|MID-0004|portal|sms bounce; email mismatch|2024-11-26 10:07|سہیل|neu
+IX-1020|MID-0045|wa|sms bounce; email mismatch|2024-11-26 09:50|سہیل|neu
+IX-1021|MID-0015|email|ocr mail upload|2024-11-26 09:33|Miguel|?
+IX-1022|MID-0052|ivr|ocr mail upload|2024-11-26 09:16|bot|neu
+IX-1023|MID-0050|portal|manual merge suggested|2024-11-26 08:59|سہیل|neg
+IX-1024|MID-0038|visit|chat in urdu: براہ کرم اپڈیٹ کریں|2024-11-26 08:42|Miguel|neu
+IX-1025|MID-0018|wa|manual merge suggested|2024-11-26 08:25|csr-fatima|pos
+IX-1026|MID-0015|portal|support ticket: delayed order|2024-11-26 08:08|csr-fatima|neu
+IX-1027|MID-0016|email|sms bounce; email mismatch|2024-11-26 07:51|سہیل|neu
+IX-1028|MID-0001|ivr|ocr mail upload|2024-11-26 07:34|csr-fatima|pos
+IX-1029|MID-0049|ivr|sms bounce; email mismatch|2024-11-26 07:17|bot|?
+IX-1030|MID-0038|visit|ocr mail upload|2024-11-26 07:00|سہیل|neg
+IX-1031|MID-0029|email|sms bounce; email mismatch|2024-11-26 06:43|Miguel|neu
+IX-1032|MID-0018|portal|chat in urdu: براہ کرم اپڈیٹ کریں|2024-11-26 06:26|csr-fatima|?
+IX-1033|MID-0001|wa|ocr mail upload|2024-11-26 06:09|System|neu
+IX-1034|MID-0023|ivr|support ticket: delayed order|2024-11-26 05:52|bot|?
+IX-1035|MID-0040|visit|ocr mail upload|2024-11-26 05:35|Miguel|pos
+IX-1036|MID-0020|visit|sms bounce; email mismatch|2024-11-26 05:18|Miguel|neg
+IX-1037|MID-0036|ivr|manual merge suggested|2024-11-26 05:01|bot|neu
+IX-1038|MID-0046|portal|manual merge suggested|2024-11-26 04:44|bot|pos
+IX-1039|MID-0008|email|ocr mail upload|2024-11-26 04:27|سہیل|pos
+IX-1040|MID-0060|portal|ocr mail upload|2024-11-26 04:10|bot|neg
+IX-1041|MID-0021|ivr|ocr mail upload|2024-11-26 03:53|bot|neu
+IX-1042|MID-0031|ivr|support ticket: delayed order|2024-11-26 03:36|سہیل|pos
+IX-1043|MID-0041|email|sms bounce; email mismatch|2024-11-26 03:19|System|?
+IX-1044|MID-0052|portal|sms bounce; email mismatch|2024-11-26 03:02|csr-fatima|pos
+IX-1045|MID-0048|wa|ocr mail upload|2024-11-26 02:45|سہیل|pos
+IX-1046|MID-0041|wa|chat in urdu: براہ کرم اپڈیٹ کریں|2024-11-26 02:28|csr-fatima|pos
+IX-1047|MID-0030|email|manual merge suggested|2024-11-26 02:11|bot|neg
+IX-1048|MID-0060|wa|support ticket: delayed order|2024-11-26 01:54|bot|neg
+IX-1049|MID-0020|portal|ocr mail upload|2024-11-26 01:37|csr-fatima|neu
+IX-1050|MID-0031|email|sms bounce; email mismatch|2024-11-26 01:20|سہیل|neu
+IX-1051|MID-0002|portal|support ticket: delayed order|2024-11-26 01:03|سہیل|pos
+IX-1052|MID-0014|email|ocr mail upload|2024-11-26 00:46|System|neg
+IX-1053|MID-0044|email|manual merge suggested|2024-11-26 00:29|سہیل|neu
+IX-1054|MID-0025|ivr|support ticket: delayed order|2024-11-26 00:12|System|neg
+IX-1055|MID-0058|portal|ocr mail upload|2024-11-25 23:55|csr-fatima|pos
+IX-1056|MID-0032|ivr|manual merge suggested|2024-11-25 23:38|Miguel|neu
+IX-1057|MID-0021|wa|sms bounce; email mismatch|2024-11-25 23:21|csr-fatima|neu
+IX-1058|MID-0007|ivr|ocr mail upload|2024-11-25 23:04|Miguel|?
+IX-1059|MID-0038|email|chat in urdu: براہ کرم اپڈیٹ کریں|2024-11-25 22:47|سہیل|?
+IX-1060|MID-0007|wa|manual merge suggested|2024-11-25 22:30|سہیل|neg
+IX-1061|MID-0012|email|support ticket: delayed order|2024-11-25 22:13|سہیل|neg
+IX-1062|MID-0023|wa|manual merge suggested|2024-11-25 21:56|Miguel|neu
+IX-1063|MID-0013|wa|sms bounce; email mismatch|2024-11-25 21:39|bot|neu
+IX-1064|MID-0013|ivr|manual merge suggested|2024-11-25 21:22|bot|pos
+IX-1065|MID-0060|wa|ocr mail upload|2024-11-25 21:05|Miguel|?
+IX-1066|MID-0038|visit|sms bounce; email mismatch|2024-11-25 20:48|Miguel|?
+IX-1067|MID-0050|visit|ocr mail upload|2024-11-25 20:31|سہیل|neu
+IX-1068|MID-0056|portal|ocr mail upload|2024-11-25 20:14|bot|pos
+IX-1069|MID-0054|portal|support ticket: delayed order|2024-11-25 19:57|bot|pos

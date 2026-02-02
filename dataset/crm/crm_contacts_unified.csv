@@ -1,0 +1,76 @@
+master_id,contact_name,email_or_phone,city,tier,aka,source_note
+MID-0000,آلی,both:user0@mail.com|+971556267,Delhi,tier-سونا,aka Laila,legacy erp id= 49
+MID-0001,ALE,both:user1@mail.com|+971551903,Doha,silver,Sr. Miguel,Merged CRM+POS
+MID-0002,Ale,email:user2@mail.com,Multan,plat,Sr. Miguel,from whatsapp
+MID-0003,Ali,email:user3@mail.com,Dubai,silver,aka Laila,from whatsapp
+MID-0004,Ale,tel:+92300298061,Multan,silver,alias: लीला,Merged CRM+POS
+MID-0005,Alee,email:user5@mail.com,Multan,gold,,Merged CRM+POS
+MID-0006,ALE,email:user6@mail.com,Delhi,gold,alias: लीला,legacy erp id= 24
+MID-0007,Alee,email:user7@mail.com,Delhi,gold,aka Laila,legacy erp id= 57
+MID-0008,Alee,both:user8@mail.com|+971555033,Multan,plat,aka Laila,from whatsapp
+MID-0009,ALE,email:user9@mail.com,Multan,plat,alias: लीला,from whatsapp
+MID-0010,آلی,tel:+92300974670,Dubai,gold,aka Laila,legacy erp id= 72
+MID-0011,Ali,email:user11@mail.com,Multan,tier-سونا,alias: लीला,from whatsapp
+MID-0012,Ali,email:user12@mail.com,Karachi,tier-سونا,goes by "Z",Merged CRM+POS
+MID-0013,Ally,both:user13@mail.com|+971555202,Multan,tier-سونا,alias: लीला,from whatsapp
+MID-0014,Ally,email:user14@mail.com,Doha,silver,Sr. Miguel,Merged CRM+POS
+MID-0015,Ale,email:user15@mail.com,Karachi,silver,aka Laila,legacy erp id= 70
+MID-0016,Ali,tel:+92300350862,Karachi,silver,aka Laila,Merged CRM+POS
+MID-0017,Ale,both:user17@mail.com|+971558177,Karachi,tier-سونا,,Merged CRM+POS
+MID-0018,Alee,both:user18@mail.com|+971554447,Dubai,silver,alias: लीला,Merged CRM+POS
+MID-0019,Ally,tel:+92300374096,Delhi,gold,goes by "Z",legacy erp id= 17
+MID-0020,Alee,email:user20@mail.com,Karachi,gold,,Merged CRM+POS
+MID-0021,ALE,email:user21@mail.com,Doha,tier-سونا,Sr. Miguel,Merged CRM+POS
+MID-0022,Ale,email:user22@mail.com,Riyadh,plat,alias: लीला,Merged CRM+POS
+MID-0023,آلی,email:user23@mail.com,Riyadh,gold,aka Laila,legacy erp id= 51
+MID-0024,Alee,email:user24@mail.com,Delhi,silver,aka Laila,Merged CRM+POS
+MID-0025,Ale,both:user25@mail.com|+971554678,Lahore,silver,,from whatsapp
+MID-0026,Ale,tel:+92300787222,Multan,tier-سونا,,from whatsapp
+MID-0027,ALE,tel:+92300625502,Multan,tier-سونا,goes by "Z",Merged CRM+POS
+MID-0028,Ale,email:user28@mail.com,Dubai,gold,,legacy erp id= 59
+MID-0029,Ally,tel:+92300887063,Doha,plat,goes by "Z",Merged CRM+POS
+MID-0030,آلی,email:user30@mail.com,Delhi,gold,,legacy erp id= 90
+MID-0031,آلی,tel:+92300552708,Multan,tier-سونا,goes by "Z",legacy erp id= 66
+MID-0032,Ally,both:user32@mail.com|+971556341,Delhi,gold,,Merged CRM+POS
+MID-0033,Alee,both:user33@mail.com|+971554128,Karachi,plat,goes by "Z",from whatsapp
+MID-0034,Ally,email:user34@mail.com,Delhi,gold,,Merged CRM+POS
+MID-0035,ALE,both:user35@mail.com|+971555920,Delhi,silver,alias: लीला,Merged CRM+POS
+MID-0036,Ale,both:user36@mail.com|+971557296,Delhi,gold,Sr. Miguel,Merged CRM+POS
+MID-0037,آلی,tel:+92300706065,Multan,gold,goes by "Z",from whatsapp
+MID-0038,Alee,tel:+92300542379,Karachi,gold,goes by "Z",legacy erp id= 72
+MID-0039,Ale,both:user39@mail.com|+971551578,Lahore,silver,alias: लीला,Merged CRM+POS
+MID-0040,Ali,tel:+92300458722,Dubai,gold,aka Laila,Merged CRM+POS
+MID-0041,Ali,both:user41@mail.com|+971556169,Doha,tier-سونا,Sr. Miguel,legacy erp id= 70
+MID-0042,Ally,both:user42@mail.com|+971552662,Karachi,gold,goes by "Z",legacy erp id= 30
+MID-0043,Ale,email:user43@mail.com,Riyadh,tier-سونا,aka Laila,from whatsapp
+MID-0044,Ali,tel:+92300807228,Lahore,silver,goes by "Z",legacy erp id= 27
+MID-0045,آلی,email:user45@mail.com,Riyadh,plat,,from whatsapp
+MID-0046,Alee,tel:+92300580174,Multan,plat,alias: लीला,Merged CRM+POS
+MID-0047,Ali,both:user47@mail.com|+971553210,Dubai,tier-سونا,Sr. Miguel,Merged CRM+POS
+MID-0048,ALE,both:user48@mail.com|+971555789,Doha,silver,goes by "Z",from whatsapp
+MID-0049,Ali,email:user49@mail.com,Dubai,plat,,from whatsapp
+MID-0050,Ale,tel:+92300135694,Karachi,silver,Sr. Miguel,from whatsapp
+MID-0051,Ally,tel:+92300581849,Lahore,plat,Sr. Miguel,from whatsapp
+MID-0052,Ally,email:user52@mail.com,Doha,silver,aka Laila,Merged CRM+POS
+MID-0053,آلی,tel:+92300320451,Delhi,silver,Sr. Miguel,from whatsapp
+MID-0054,Ally,tel:+92300495722,Delhi,plat,,legacy erp id= 26
+MID-0055,Ale,tel:+92300313384,Dubai,silver,Sr. Miguel,from whatsapp
+MID-0056,ALE,email:user56@mail.com,Lahore,gold,aka Laila,Merged CRM+POS
+MID-0057,Alee,email:user57@mail.com,Riyadh,gold,aka Laila,Merged CRM+POS
+MID-0058,ALE,both:user58@mail.com|+971556589,Lahore,gold,aka Laila,from whatsapp
+MID-0059,ALE,both:user59@mail.com|+971552733,Lahore,silver,,Merged CRM+POS
+MID-0060,Alee,email:user60@mail.com,Delhi,gold,aka Laila,Merged CRM+POS
+MID-0061,آلی,email:user61@mail.com,Delhi,gold,aka Laila,from whatsapp
+MID-0062,آلی,tel:+92300413167,Karachi,silver,goes by "Z",Merged CRM+POS
+MID-0063,Ally,both:user63@mail.com|+971559880,Karachi,silver,goes by "Z",Merged CRM+POS
+MID-0064,Ally,email:user64@mail.com,Delhi,plat,goes by "Z",legacy erp id= 86
+MID-0065,ALE,tel:+92300410377,Dubai,plat,alias: लीला,from whatsapp
+MID-0066,ALE,tel:+92300827845,Doha,gold,aka Laila,Merged CRM+POS
+MID-0067,آلی,both:user67@mail.com|+971551989,Doha,tier-سونا,aka Laila,from whatsapp
+MID-0068,Ali,tel:+92300891533,Riyadh,plat,,from whatsapp
+MID-0069,Ale,tel:+92300386296,Dubai,tier-سونا,aka Laila,legacy erp id= 57
+MID-0070,آلی,both:user70@mail.com|+971559944,Karachi,gold,Sr. Miguel,Merged CRM+POS
+MID-0071,ALE,tel:+92300481148,Delhi,plat,aka Laila,legacy erp id= 61
+MID-0072,آلی,both:user72@mail.com|+971553327,Doha,tier-سونا,,Merged CRM+POS
+MID-0073,Ally,tel:+92300511098,Dubai,silver,goes by "Z",from whatsapp
+MID-0074,Alee,email:user74@mail.com,Lahore,silver,goes by "Z",legacy erp id= 60

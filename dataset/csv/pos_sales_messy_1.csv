@@ -1,0 +1,153 @@
+txn_id,Store Code,register_id|sku,sku_desc,qty,unit_price,currency,txn_ts,payment_method,loyalty_or_phone,notes
+TR-1409,NYC-Midtown,POS-B,SUGAR-1KG,糖 1公斤 white sugar,1,18.54,USD,2024-11-25 04:48:00,card,9988776655,split tender / piso 2 register
+TR-8359,NYC-Midtown,POS-A,SHMP-HERB,Herbal Shampoo 300ml,10,10.85,AED,2024-11-11T07:51:00,upi,LOY123,OCR?? receipt unreadable
+TR-7201,Outlet_02,POS-1,HUMMUS-PK,Hummus Spread 200g,5,5.21,usd,2024-11-16T06:35:00,cash,NULL,manual override, ग्राहक insisted
+TXN-0003,Lahore-Cantt,POS-B,TEA-MASALA,चाय मसाला tea blend,10,23.45,USD,2024-11-18T20:35:00,card,9988776655,شکایات: card declined first
+TR-1916,DXB-Downtown,POS-A,HUMMUS-PK,Hummus Spread 200g,3,7.06,PKR,2024-10-31T20:00:00,wallet,9988776655,inventory sync lag - see ERP log
+TXN-0005,NYC-Midtown,Till-07,FACE-CRM,Crème Visage Hydrate,2,PKR 5.87,PKR,2024-11-22T12:13:00,cash,9988776655,inventory sync lag - see ERP log
+TR-8668,NYC-Midtown,POS-A,LAYS-CRV,Crisps Paprika 52g,10,AED 22.18,AED,2024-11-11T03:57:00,upi,9988776655,شکایات: card declined first
+TR-9317,Outlet_02,POS-1,SUGAR-1KG,糖 1公斤 white sugar,1,PKR 9.66,PKR,2024-11-02T12:13:00,split,vip-AZ11,شکایات: card declined first
+TXN-0008,STR-001,POS-B,LAYS-CRV,Crisps Paprika 52g,1,18.43,USD,2024-11-02T09:39:00,card,PK+9230088,شکایات: card declined first
+TR-9835,DXB-Downtown,POS-1,FACE-CRM,Crème Visage Hydrate,10,EUR 16.42,EUR,2024-11-06T02:22:00,card,LOY123
+TR-1964,DXB-Downtown,POS-A,COLA-500,Cola Classic 500ml,2,2.24,PKR,2024-11-04T13:18:00,card,PK+9230088,split tender / piso 2 register
+TXN-0011,Karachi-KHI5,POS-1,FACE-CRM,Crème Visage Hydrate,3,11.94,USD,2024-10-28 05:42:00,upi,PK+9230088,OCR?? receipt unreadable
+TXN-0012,LHR-Flagship,POS-1,BIS-OATS,Biscuit Avena,1,USD 21,92,USD,2024-11-01 14:24:00,voucher,LOY-URDU,duplicate? see TXN-0003
+TR-8886,DXB-Downtown,Till-07,COLA-500,Cola Classic 500ml,1,9.78,EUR,2024-11-05T22:31:00,voucher,PK+9230088,duplicate? see TXN-0003
+TR-9883,STR-001,POS-1,COLA-500,Cola Classic 500ml,1,pkr 14.81,pkr,2024-11-03 12:49:00,card,LOY123,split tender / piso 2 register
+TR-1651,Outlet_02,Till-07,HUMMUS-PK,Hummus Spread 200g,2,5.5,AED,2024-11-08T15:12:00,voucher,vip-AZ11,شکایات: card declined first,extra_col=tax:0.66
+TR-2638,Outlet_02,POS-B,TEA-MASALA,चाय मसाला tea blend,1,23.36,USD,2024-11-09T19:53:00,upi,NULL,split tender / piso 2 register
+TXN-0017,NYC-Midtown,POS-A,SHMP-HERB,Herbal Shampoo 300ml,2,3.33,USD,2024-11-19T13:43:00,split,9988776655,inventory sync lag - see ERP log
+TXN-0018,STR-001,POS-A,FACE-CRM,Crème Visage Hydrate,2,1.58,AED,2024-10-28T15:37:00,card,PK+9230088,شکایات: card declined first
+TR-3442,STR-001,POS-1,SHMP-HERB,Herbal Shampoo 300ml,3,3.62,AED,2024-11-24T19:56:00,card,PK+9230088,manual override, ग्राहक insisted
+TR-3532,DXB-Downtown,POS-B,SHMP-HERB,Herbal Shampoo 300ml,3,1.11,AED,2024-11-07T21:48:00,voucher,NULL,manual override, ग्राहक insisted,extra_col=tax:0.13
+TR-4644,DXB-Downtown,Till-07,HUMMUS-PK,Hummus Spread 200g,2,PKR 20.6,PKR,2024-10-27T14:35:00,wallet,vip-AZ11,duplicate? see TXN-0003
+TR-9785,Lahore-Cantt,POS-A,LAYS-CRV,Crisps Paprika 52g,2,4.87,aed,2024-10-30T11:54:00,voucher,NULL,OCR?? receipt unreadable,extra_col=tax:0.58
+TXN-0023,STR-001,Till-07,COLA-500,Cola Classic 500ml,5,23.18,PKR,2024-11-23T11:05:00,wallet,LOY-URDU,OCR?? receipt unreadable
+TR-6344,Karachi-KHI5,POS-1,SHMP-HERB,Herbal Shampoo 300ml,1,10.8,EUR,2024-11-18T17:25:00,wallet,,split tender / piso 2 register
+TR-6279,DEL-SN16,Till-07,BIS-OATS,Biscuit Avena,10,5.74,EUR,2024-10-24T03:39:00,cash,vip-AZ11,split tender / piso 2 register,extra_col=tax:0.69
+TXN-0026,NYC-Midtown,POS-B,SUGAR-1KG,糖 1公斤 white sugar,1,1.1,PKR,2024-10-29T19:50:00,cash,,شکایات: card declined first
+TXN-0027,LHR-Flagship,POS-A,LAYS-CRV,Crisps Paprika 52g,3,5.86,eur,2024-11-15T07:19:00,cash,,manual override, ग्राहक insisted
+TR-8251,Karachi-KHI5,Till-07,SHMP-HERB,Herbal Shampoo 300ml,10,21.61,EUR,2024-11-15T09:27:00,wallet,NULL
+TXN-0029,NYC-Midtown,POS-1,HUMMUS-PK,Hummus Spread 200g,5,2.47,PKR,2024-10-26T01:32:00,card,LOY123,شکایات: card declined first
+TR-1320,Karachi-KHI5,Till-07,COLA-500,Cola Classic 500ml,2,7.82,EUR,2024-11-07T13:50:00,voucher,LOY-URDU,duplicate? see TXN-0003
+txn_id,Store Code,register_id|sku,sku_desc,qty,unit_price,currency,txn_ts,payment_method,loyalty_or_phone,notes
+TXN-0031,Lahore-Cantt,Till-07,SHMP-HERB,Herbal Shampoo 300ml,3,23.03,USD,2024-10-30T17:00:00,cash,LOY123,inventory sync lag - see ERP log
+TXN-0032,DEL-SN16,POS-1,HUMMUS-PK,Hummus Spread 200g,3,7.32,EUR,2024-11-22T22:03:00,voucher,LOY-URDU,promo applied via viva voce approval
+TR-1508,DXB-Downtown,POS-B,COLA-500,Cola Classic 500ml,5,4.23,PKR,2024-11-21T10:34:00,card,,inventory sync lag - see ERP log
+TR-3683,NYC-Midtown,POS-A,COLA-500,Cola Classic 500ml,2,14.61,EUR,2024-10-25T02:31:00,split,PK+9230088,duplicate? see TXN-0003
+TR-2983,STR-001,POS-1,FACE-CRM,Crème Visage Hydrate,10,9.58,aed,2024-11-07T12:42:00,cash,,OCR?? receipt unreadable
+TR-5425,DEL-SN16,Till-07,FACE-CRM,Crème Visage Hydrate,10,15.02,AED,2024-11-22T16:51:00,upi,9988776655
+TR-3979,DEL-SN16,POS-B,HUMMUS-PK,Hummus Spread 200g,2,8.84,AED,2024-11-03T03:13:00,cash,9988776655,inventory sync lag - see ERP log
+TR-8342,STR-001,POS-A,TEA-MASALA,चाय मसाला tea blend,1,10.41,PKR,2024-10-31T04:18:00,split,LOY-URDU,OCR?? receipt unreadable
+TXN-0039,NYC-Midtown,POS-B,LAYS-CRV,Crisps Paprika 52g,10,5.22,USD,2024-10-22T23:00:00,card,9988776655,inventory sync lag - see ERP log
+TXN-0040,Outlet_02,POS-B,TEA-MASALA,चाय मसाला tea blend,1,9.34,aed,2024-11-02T08:05:00,cash,LOY123,split tender / piso 2 register
+TXN-0041,STR-001,POS-1,BIS-OATS,Biscuit Avena,3,PKR 11.29,PKR,2024-11-15T03:44:00,upi,LOY123,duplicate? see TXN-0003
+TXN-0042,NYC-Midtown,POS-A,SUGAR-1KG,糖 1公斤 white sugar,1,14.17,EUR,2024-10-29T12:02:00,split,,شکایات: card declined first
+TR-1986,Outlet_02,POS-B,SUGAR-1KG,糖 1公斤 white sugar,2,16.68,PKR,2024-11-01 12:35:00,cash,,شکایات: card declined first,extra_col=tax:2.0
+TXN-0044,DEL-SN16,POS-A,SUGAR-1KG,糖 1公斤 white sugar,2,PKR 19,8,PKR,2024-11-01T20:42:00,card,vip-AZ11,duplicate? see TXN-0003
+TR-5728,DEL-SN16,POS-A,BIS-OATS,Biscuit Avena,10,EUR 7.95,EUR,2024-11-03T20:52:00,upi,LOY123,split tender / piso 2 register
+TXN-0046,STR-001,POS-1,COLA-500,Cola Classic 500ml,1,12,03,EUR,2024-11-18T09:16:00,upi,PK+9230088,duplicate? see TXN-0003
+TR-3634,Lahore-Cantt,Till-07,BIS-OATS,Biscuit Avena,2,16.73,EUR,2024-11-01 14:39:00,cash,vip-AZ11,OCR?? receipt unreadable
+TR-9889,DEL-SN16,Till-07,COLA-500,Cola Classic 500ml,1,13.2,EUR,2024-10-23 01:24:00,wallet,LOY-URDU,manual override, ग्राहक insisted
+TR-4920,LHR-Flagship,POS-1,COLA-500,Cola Classic 500ml,5,PKR 10.5,PKR,2024-11-21T11:35:00,cash,PK+9230088,duplicate? see TXN-0003
+TR-8905,DEL-SN16,POS-B,BIS-OATS,Biscuit Avena,5,4.04,PKR,2024-11-03T12:22:00,card,NULL,promo applied via viva voce approval
+TR-1042,NYC-Midtown,POS-1,BIS-OATS,Biscuit Avena,1,11.44,EUR,2024-11-01T12:40:00,upi,,OCR?? receipt unreadable
+TR-7730,STR-001,POS-1,BIS-OATS,Biscuit Avena,10,22.88,EUR,2024-10-27T10:35:00,voucher,9988776655,شکایات: card declined first
+TXN-0053,DEL-SN16,POS-A,BIS-OATS,Biscuit Avena,1,18.2,EUR,2024-11-19 14:54:00,wallet,vip-AZ11,split tender / piso 2 register
+TR-7226,Lahore-Cantt,Till-07,COLA-500,Cola Classic 500ml,5,2.18,AED,2024-10-23 15:50:00,cash,NULL,inventory sync lag - see ERP log
+TXN-0055,Lahore-Cantt,POS-A,TEA-MASALA,चाय मसाला tea blend,2,PKR 9.68,PKR,2024-11-07T21:26:00,card,9988776655,manual override, ग्राहक insisted
+TR-3344,DXB-Downtown,Till-07,TEA-MASALA,चाय मसाला tea blend,3,USD 6.76,USD,2024-11-05T11:20:00,voucher,LOY-URDU,manual override, ग्राहक insisted
+TR-5097,DEL-SN16,POS-1,SUGAR-1KG,糖 1公斤 white sugar,3,USD 21.41,USD,2024-10-31T14:49:00,wallet,PK+9230088
+TR-1803,DEL-SN16,POS-1,SUGAR-1KG,糖 1公斤 white sugar,5,20.15,PKR,2024-10-29T09:20:00,voucher,NULL,inventory sync lag - see ERP log,extra_col=tax:2.42
+TXN-0059,DEL-SN16,POS-A,HUMMUS-PK,Hummus Spread 200g,10,3.72,AED,2024-11-07T17:40:00,card,NULL,split tender / piso 2 register
+TXN-0060,DEL-SN16,POS-1,HUMMUS-PK,Hummus Spread 200g,1,11.97,USD,2024-11-16T09:05:00,voucher,PK+9230088,شکایات: card declined first
+TXN-0061,Outlet_02,Till-07,HUMMUS-PK,Hummus Spread 200g,10,18.85,AED,2024-10-28T14:03:00,cash,PK+9230088,manual override, ग्राहक insisted
+TR-2035,DEL-SN16,POS-1,FACE-CRM,Crème Visage Hydrate,1,3.92,USD,2024-11-04T05:26:00,card,LOY-URDU,manual override, ग्राहक insisted
+TR-3531,Karachi-KHI5,POS-A,BIS-OATS,Biscuit Avena,5,10.5,aed,2024-11-09T18:47:00,upi,9988776655,duplicate? see TXN-0003
+TR-1992,Karachi-KHI5,POS-1,SUGAR-1KG,糖 1公斤 white sugar,1,23.75,eur,2024-11-16T23:50:00,split,LOY123,promo applied via viva voce approval,extra_col=tax:2.85
+TXN-0065,DXB-Downtown,POS-B,SUGAR-1KG,糖 1公斤 white sugar,2,USD 19.47,USD,2024-11-20T01:28:00,split,vip-AZ11,duplicate? see TXN-0003
+TR-4898,Lahore-Cantt,POS-A,SHMP-HERB,Herbal Shampoo 300ml,2,1.78,EUR,2024-10-23 17:03:00,upi,NULL,OCR?? receipt unreadable
+TXN-0067,NYC-Midtown,Till-07,COLA-500,Cola Classic 500ml,1,24.97,EUR,2024-11-21T17:35:00,upi,LOY123,promo applied via viva voce approval,extra_col=tax:3.0
+TR-6327,Karachi-KHI5,POS-1,BIS-OATS,Biscuit Avena,5,15.33,USD,2024-11-21T10:32:00,voucher,NULL,split tender / piso 2 register
+TXN-0069,DEL-SN16,Till-07,FACE-CRM,Crème Visage Hydrate,10,EUR 2.83,EUR,2024-11-15T01:06:00,card,PK+9230088,شکایات: card declined first
+TR-3131,STR-001,POS-1,LAYS-CRV,Crisps Paprika 52g,3,9.16,EUR,2024-10-24 19:55:00,wallet,LOY-URDU,OCR?? receipt unreadable
+TXN-0001,Outlet_02,POS-1,HUMMUS-PK,Hummus Spread 200g,1,19,18,PKR,2024-11-01T02:47:00,split,LOY-URDU,inventory sync lag - see ERP log
+TXN-0002,LHR-Flagship,POS-1,TEA-MASALA,चाय मसाला tea blend,2,9,1,PKR,2024-10-31T20:56:00,cash,9988776655,inventory sync lag - see ERP log
+TR-6585,LHR-Flagship,POS-1,TEA-MASALA,चाय मसाला tea blend,10,USD 8.45,USD,2024-11-19T13:34:00,split,LOY123,inventory sync lag - see ERP log
+TR-4531,Outlet_02,POS-1,FACE-CRM,Crème Visage Hydrate,1,EUR 7.44,EUR,2024-11-12 14:38:00,upi,LOY-URDU,promo applied via viva voce approval
+TXN-0005,Lahore-Cantt,POS-A,COLA-500,Cola Classic 500ml,3,18.8,PKR,2024-11-02T09:47:00,split,LOY-URDU,duplicate? see TXN-0003
+TR-8532,Outlet_02,POS-1,FACE-CRM,Crème Visage Hydrate,5,10.41,EUR,2024-11-08 05:06:00,wallet,9988776655,duplicate? see TXN-0003
+TR-2734,DXB-Downtown,Till-07,FACE-CRM,Crème Visage Hydrate,5,2.43,AED,2024-11-16T13:30:00,card,LOY123,split tender / piso 2 register
+TXN-0008,LHR-Flagship,POS-B,LAYS-CRV,Crisps Paprika 52g,1,6.77,PKR,2024-10-23T01:09:00,cash,9988776655,duplicate? see TXN-0003
+TR-6295,Lahore-Cantt,POS-B,BIS-OATS,Biscuit Avena,1,11,99,AED,2024-10-30 17:31:00,split,LOY123,OCR?? receipt unreadable
+TR-2479,Karachi-KHI5,Till-07,COLA-500,Cola Classic 500ml,3,22.77,PKR,2024-11-05T00:00:00,cash,
+TR-1641,DXB-Downtown,Till-07,BIS-OATS,Biscuit Avena,5,PKR 13.31,PKR,2024-11-13T18:31:00,wallet,PK+9230088,split tender / piso 2 register
+TR-7333,NYC-Midtown,POS-1,SHMP-HERB,Herbal Shampoo 300ml,2,PKR 2.5,PKR,2024-11-12T12:39:00,voucher,PK+9230088,شکایات: card declined first,extra_col=tax:0.3
+TR-6381,LHR-Flagship,POS-A,FACE-CRM,Crème Visage Hydrate,5,9.36,AED,2024-11-16T21:33:00,upi,9988776655,manual override, ग्राहक insisted
+TR-9843,STR-001,POS-1,SHMP-HERB,Herbal Shampoo 300ml,5,PKR 9.73,PKR,2024-10-26T02:44:00,card,PK+9230088,شکایات: card declined first
+TR-8355,DXB-Downtown,POS-B,TEA-MASALA,चाय मसाला tea blend,3,22.65,PKR,2024-10-31T16:27:00,upi,NULL,OCR?? receipt unreadable
+TXN-0016,LHR-Flagship,POS-1,COLA-500,Cola Classic 500ml,10,12.27,AED,2024-11-21T23:27:00,split,NULL,promo applied via viva voce approval
+TXN-0017,Karachi-KHI5,POS-A,SUGAR-1KG,糖 1公斤 white sugar,3,22,17,USD,2024-11-08T14:28:00,card,,promo applied via viva voce approval
+TR-3392,LHR-Flagship,POS-A,TEA-MASALA,चाय मसाला tea blend,3,17.55,PKR,2024-11-05T07:07:00,cash,LOY123,promo applied via viva voce approval
+TR-2821,NYC-Midtown,POS-B,TEA-MASALA,चाय मसाला tea blend,1,1,67,EUR,2024-10-29T07:14:00,cash,NULL,شکایات: card declined first
+TXN-0020,Karachi-KHI5,POS-A,HUMMUS-PK,Hummus Spread 200g,1,14.48,PKR,2024-11-22T18:00:00,wallet,LOY123
+txn_id,Store Code,register_id|sku,sku_desc,qty,unit_price,currency,txn_ts,payment_method,loyalty_or_phone,notes
+TR-1713,Karachi-KHI5,POS-1,TEA-MASALA,चाय मसाला tea blend,10,0.9,USD,2024-10-24T06:56:00,cash,NULL,split tender / piso 2 register,extra_col=tax:0.11
+TR-3868,DEL-SN16,Till-07,SHMP-HERB,Herbal Shampoo 300ml,1,2.05,eur,2024-11-17 11:19:00,card,LOY123,OCR?? receipt unreadable
+TXN-0023,DXB-Downtown,POS-1,HUMMUS-PK,Hummus Spread 200g,1,21.71,AED,2024-11-09T21:32:00,upi,PK+9230088,شکایات: card declined first
+TR-9507,NYC-Midtown,POS-A,FACE-CRM,Crème Visage Hydrate,1,11.05,PKR,2024-11-12T00:40:00,wallet,PK+9230088,OCR?? receipt unreadable
+TXN-0025,STR-001,POS-1,FACE-CRM,Crème Visage Hydrate,2,16.17,usd,2024-10-28T15:10:00,split,NULL,inventory sync lag - see ERP log,extra_col=tax:1.94
+TR-1570,LHR-Flagship,POS-A,SUGAR-1KG,糖 1公斤 white sugar,10,9.48,EUR,2024-11-25T04:08:00,voucher,,OCR?? receipt unreadable
+TXN-0027,NYC-Midtown,POS-B,LAYS-CRV,Crisps Paprika 52g,1,18.52,EUR,2024-11-01T02:01:00,wallet,PK+9230088,شکایات: card declined first
+TXN-0028,LHR-Flagship,POS-A,BIS-OATS,Biscuit Avena,1,22.52,EUR,2024-10-26T14:40:00,wallet,PK+9230088,OCR?? receipt unreadable
+TXN-0029,LHR-Flagship,POS-1,SUGAR-1KG,糖 1公斤 white sugar,1,24.64,PKR,2024-11-04 03:54:00,split,LOY-URDU,OCR?? receipt unreadable,extra_col=tax:2.96
+TXN-0030,Karachi-KHI5,Till-07,FACE-CRM,Crème Visage Hydrate,3,20.67,USD,2024-11-12T05:14:00,upi,,inventory sync lag - see ERP log
+TR-3114,Karachi-KHI5,POS-A,LAYS-CRV,Crisps Paprika 52g,5,PKR 4.25,PKR,2024-10-25T08:44:00,split,vip-AZ11,duplicate? see TXN-0003
+TR-9740,Outlet_02,POS-B,SHMP-HERB,Herbal Shampoo 300ml,1,16.64,AED,2024-10-31 23:53:00,cash,LOY123,promo applied via viva voce approval
+TR-1496,DEL-SN16,POS-1,TEA-MASALA,चाय मसाला tea blend,3,6.5,EUR,2024-11-23T07:48:00,card,,شکایات: card declined first
+TR-6658,Karachi-KHI5,POS-B,HUMMUS-PK,Hummus Spread 200g,5,AED 14.26,AED,2024-11-21T01:41:00,card,9988776655,promo applied via viva voce approval
+TR-3616,Lahore-Cantt,POS-1,SUGAR-1KG,糖 1公斤 white sugar,1,12.71,EUR,2024-11-12T14:30:00,cash,
+TXN-0036,DEL-SN16,POS-1,COLA-500,Cola Classic 500ml,1,11.06,AED,2024-11-08T07:03:00,upi,LOY123,split tender / piso 2 register
+TR-5582,Outlet_02,POS-B,LAYS-CRV,Crisps Paprika 52g,3,9,64,AED,2024-11-10T00:10:00,card,LOY-URDU,split tender / piso 2 register,extra_col=tax:1.16
+TR-9508,DEL-SN16,POS-B,SHMP-HERB,Herbal Shampoo 300ml,2,23.32,AED,2024-10-29T14:08:00,wallet,LOY-URDU,OCR?? receipt unreadable
+TR-1272,Lahore-Cantt,POS-1,LAYS-CRV,Crisps Paprika 52g,3,14.8,USD,2024-11-14T13:29:00,split,LOY-URDU,manual override, ग्राहक insisted
+TR-7229,LHR-Flagship,POS-B,COLA-500,Cola Classic 500ml,5,23.73,USD,2024-11-06T13:47:00,card,,inventory sync lag - see ERP log
+TR-2020,LHR-Flagship,POS-B,HUMMUS-PK,Hummus Spread 200g,10,12.22,EUR,2024-11-18T18:21:00,split,vip-AZ11,split tender / piso 2 register
+TR-8932,DXB-Downtown,POS-B,TEA-MASALA,चाय मसाला tea blend,5,7.81,AED,2024-10-25T13:34:00,voucher,,OCR?? receipt unreadable
+TXN-0043,Karachi-KHI5,Till-07,HUMMUS-PK,Hummus Spread 200g,1,7.62,AED,2024-11-23T01:11:00,upi,PK+9230088,OCR?? receipt unreadable
+TR-5450,LHR-Flagship,POS-A,SUGAR-1KG,糖 1公斤 white sugar,1,PKR 1.74,PKR,2024-11-24T06:10:00,wallet,PK+9230088,شکایات: card declined first,extra_col=tax:0.21
+TR-7666,DEL-SN16,Till-07,SUGAR-1KG,糖 1公斤 white sugar,2,8.37,USD,2024-11-22T13:48:00,card,LOY-URDU,inventory sync lag - see ERP log
+TR-3880,STR-001,Till-07,BIS-OATS,Biscuit Avena,1,23.45,AED,2024-11-26T05:23:00,split,LOY123,OCR?? receipt unreadable
+TR-9261,DEL-SN16,POS-1,SUGAR-1KG,糖 1公斤 white sugar,1,8.6,EUR,2024-10-24T22:36:00,voucher,vip-AZ11,duplicate? see TXN-0003
+TR-7643,Karachi-KHI5,POS-1,LAYS-CRV,Crisps Paprika 52g,3,16.9,PKR,2024-11-04T22:00:00,card,LOY123,OCR?? receipt unreadable
+TR-1187,NYC-Midtown,POS-1,SUGAR-1KG,糖 1公斤 white sugar,1,16.86,EUR,2024-11-08T04:41:00,voucher,NULL,OCR?? receipt unreadable
+TXN-0050,LHR-Flagship,Till-07,SHMP-HERB,Herbal Shampoo 300ml,3,18.82,AED,2024-11-01T15:36:00,split,NULL,inventory sync lag - see ERP log
+TR-9609,DEL-SN16,POS-1,LAYS-CRV,Crisps Paprika 52g,5,3.25,PKR,2024-11-19T19:50:00,split,,promo applied via viva voce approval
+TR-1911,DEL-SN16,POS-B,FACE-CRM,Crème Visage Hydrate,3,EUR 14.32,EUR,2024-11-12T14:54:00,upi,vip-AZ11,duplicate? see TXN-0003,extra_col=tax:1.72
+TR-9866,STR-001,POS-A,BIS-OATS,Biscuit Avena,1,7.53,PKR,2024-10-28T10:48:00,voucher,,OCR?? receipt unreadable
+TXN-0054,LHR-Flagship,POS-1,LAYS-CRV,Crisps Paprika 52g,1,24.82,EUR,2024-10-24T12:30:00,cash,NULL,promo applied via viva voce approval
+TXN-0055,DXB-Downtown,POS-B,BIS-OATS,Biscuit Avena,2,4.3,PKR,2024-10-24T15:35:00,cash,NULL
+TXN-0056,Outlet_02,POS-A,BIS-OATS,Biscuit Avena,5,16.96,USD,2024-11-24T15:11:00,card,LOY-URDU,manual override, ग्राहक insisted,extra_col=tax:2.04
+TXN-0057,Lahore-Cantt,POS-1,SUGAR-1KG,糖 1公斤 white sugar,2,21.97,PKR,2024-11-14 02:58:00,split,PK+9230088,manual override, ग्राहक insisted
+TR-7244,Lahore-Cantt,Till-07,FACE-CRM,Crème Visage Hydrate,1,7.85,PKR,2024-11-05T02:18:00,card,vip-AZ11,duplicate? see TXN-0003
+TR-9683,LHR-Flagship,Till-07,SUGAR-1KG,糖 1公斤 white sugar,2,USD 5.48,USD,2024-11-09 18:12:00,voucher,NULL
+TXN-0060,DXB-Downtown,Till-07,SUGAR-1KG,糖 1公斤 white sugar,2,7.93,USD,2024-11-17T23:57:00,cash,PK+9230088,duplicate? see TXN-0003
+TR-6269,NYC-Midtown,Till-07,BIS-OATS,Biscuit Avena,5,16.39,AED,2024-11-03T07:23:00,upi,LOY123,duplicate? see TXN-0003
+TXN-0062,Karachi-KHI5,POS-A,SUGAR-1KG,糖 1公斤 white sugar,10,AED 4.08,AED,2024-10-31T01:35:00,upi,vip-AZ11,manual override, ग्राहक insisted
+TR-6530,NYC-Midtown,Till-07,BIS-OATS,Biscuit Avena,3,4.62,AED,2024-10-24T20:44:00,card,LOY-URDU
+TR-1794,STR-001,Till-07,SHMP-HERB,Herbal Shampoo 300ml,10,6.17,pkr,2024-11-03T15:07:00,cash,LOY-URDU,inventory sync lag - see ERP log
+TXN-0065,Karachi-KHI5,POS-A,COLA-500,Cola Classic 500ml,5,18.19,aed,2024-10-25T21:16:00,card,LOY123,promo applied via viva voce approval
+TXN-0066,Karachi-KHI5,POS-A,HUMMUS-PK,Hummus Spread 200g,3,11,75,PKR,2024-11-16T08:49:00,cash,PK+9230088,duplicate? see TXN-0003
+TR-1154,LHR-Flagship,POS-A,BIS-OATS,Biscuit Avena,3,16.3,AED,2024-11-22T07:21:00,cash,9988776655,manual override, ग्राहक insisted
+TR-5593,STR-001,POS-B,HUMMUS-PK,Hummus Spread 200g,1,24.06,PKR,2024-10-25T05:02:00,cash,vip-AZ11,manual override, ग्राहक insisted
+TR-7288,LHR-Flagship,POS-A,HUMMUS-PK,Hummus Spread 200g,1,2.89,PKR,2024-11-11T03:29:00,split,LOY-URDU,شکایات: card declined first
+TR-4737,Lahore-Cantt,Till-07,FACE-CRM,Crème Visage Hydrate,1,eur 17.15,eur,2024-10-29T11:49:00,card,PK+9230088,promo applied via viva voce approval
+TR-6188,Lahore-Cantt,POS-A,LAYS-CRV,Crisps Paprika 52g,1,23.6,EUR,2024-11-14T08:51:00,cash,9988776655
+TXN-0002,Outlet_02,POS-1,FACE-CRM,Crème Visage Hydrate,1,EUR 7.65,EUR,2024-10-24T15:47:00,card,LOY-URDU,split tender / piso 2 register,extra_col=tax:0.92
+TR-2036,LHR-Flagship,Till-07,TEA-MASALA,चाय मसाला tea blend,3,USD 7.84,USD,2024-11-15T10:10:00,upi,LOY-URDU,split tender / piso 2 register
+TXN-0004,Karachi-KHI5,POS-1,BIS-OATS,Biscuit Avena,2,PKR 11.05,PKR,2024-10-30T04:38:00,card,,OCR?? receipt unreadable
+TR-4971,Lahore-Cantt,Till-07,TEA-MASALA,चाय मसाला tea blend,3,9.44,PKR,2024-11-01T19:32:00,split,LOY123,inventory sync lag - see ERP log
+TR-7703,DEL-SN16,POS-B,TEA-MASALA,चाय मसाला tea blend,1,6.69,PKR,2024-11-09 11:44:00,split,,split tender / piso 2 register
+TR-6890,Outlet_02,POS-A,SUGAR-1KG,糖 1公斤 white sugar,10,16.79,PKR,2024-11-24T15:07:00,voucher,PK+9230088,inventory sync lag - see ERP log
+TXN-0008,NYC-Midtown,POS-B,SUGAR-1KG,糖 1公斤 white sugar,3,9.67,EUR,2024-10-30T20:37:00,card,vip-AZ11
+TR-3321,Lahore-Cantt,POS-1,HUMMUS-PK,Hummus Spread 200g,3,EUR 19,71,EUR,2024-11-22T04:53:00,voucher,

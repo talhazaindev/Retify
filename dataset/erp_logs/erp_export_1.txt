@@ -1,0 +1,80 @@
+2024-11-24 15:30:00 | OCR_UPLOAD | REF:LHR-Flagship>STR-001 batch B33
+2024-11-24 15:45:00 | OCR_UPLOAD | CRC mismatch @ line 200
+2024-11-24 16:00:00 | CYCLE_COUNT | manual override by user anita
+2024-11-24 16:15:00 | OCR_UPLOAD | {"sku":"LAYS-CRV","qty":39}
+2024-11-24 16:30:00 | CYCLE_COUNT | CRC mismatch @ line 200
+2024-11-24 16:45:00 | INVENTORY_SYNC | manual override by user anita
+2024-11-24 17:00:00 | CYCLE_COUNT | خطا:负库存
+2024-11-24 17:15:00 | ALERT | CRC mismatch @ line 200
+2024-11-24 17:30:00 | ALERT | manual override by user anita
+2024-11-24 17:45:00 | ALERT | خطا:负库存
+2024-11-24 18:00:00 | BIN_MOVE | REF:Outlet_02>STR-001 batch B13
+2024-11-24 18:15:00 | TRANSFER | REF:DEL-SN16>DEL-SN16 batch B51
+2024-11-24 18:30:00 | OCR_UPLOAD | {"sku":"SUGAR-1KG","qty":-7}
+2024-11-24 18:45:00 | INVENTORY_SYNC | CRC mismatch @ line 200
+2024-11-24 19:00:00 | BIN_MOVE | manual override by user anita
+2024-11-24 19:15:00 | TRANSFER | CRC mismatch @ line 200
+2024-11-24 19:30:00 | TRANSFER | خطا:负库存
+2024-11-24 19:45:00 | INVENTORY_SYNC | CRC mismatch @ line 200
+2024-11-24 20:00:00 | ALERT | REF:LHR-Flagship>DEL-SN16 batch B34
+2024-11-24 20:15:00 | BIN_MOVE | خطا:负库存
+2024-11-24 20:30:00 | TRANSFER | خطا:负库存
+2024-11-24 20:45:00 | INVENTORY_SYNC | manual override by user anita
+2024-11-24 21:00:00 | TRANSFER | CRC mismatch @ line 200
+2024-11-24 21:15:00 | CYCLE_COUNT | {"sku":"FACE-CRM","qty":25}
+2024-11-24 21:30:00 | BIN_MOVE | {"sku":"SUGAR-1KG","qty":46}
+2024-11-24 21:45:00 | BIN_MOVE | CRC mismatch @ line 200
+2024-11-24 22:00:00 | ALERT | REF:Lahore-Cantt>STR-001 batch B27
+2024-11-24 22:15:00 | BIN_MOVE | خطا:负库存
+2024-11-24 22:30:00 | BIN_MOVE | خطا:负库存
+2024-11-24 22:45:00 | INVENTORY_SYNC | {"sku":"BIS-OATS","qty":-4}
+2024-11-24 23:00:00 | ALERT | REF:Karachi-KHI5>DEL-SN16 batch B48
+2024-11-24 23:15:00 | INVENTORY_SYNC | خطا:负库存
+2024-11-24 23:30:00 | ALERT | manual override by user anita
+2024-11-24 23:45:00 | BIN_MOVE | CRC mismatch @ line 200
+2024-11-25 00:00:00 | CYCLE_COUNT | REF:Karachi-KHI5>STR-001 batch B40
+2024-11-25 00:15:00 | INVENTORY_SYNC | REF:Karachi-KHI5>STR-001 batch B11
+2024-11-25 00:30:00 | INVENTORY_SYNC | CRC mismatch @ line 200
+2024-11-25 00:45:00 | INVENTORY_SYNC | خطا:负库存
+2024-11-25 01:00:00 | ALERT | خطا:负库存
+2024-11-25 01:15:00 | TRANSFER | CRC mismatch @ line 200
+2024-11-25 01:30:00 | BIN_MOVE | خطا:负库存
+2024-11-25 01:45:00 | INVENTORY_SYNC | {"sku":"COLA-500","qty":24}
+2024-11-25 02:00:00 | TRANSFER | REF:DXB-Downtown>NYC-Midtown batch B80
+2024-11-25 02:15:00 | INVENTORY_SYNC | manual override by user anita
+2024-11-25 02:30:00 | INVENTORY_SYNC | خطا:负库存
+2024-11-25 02:45:00 | ALERT | manual override by user anita
+2024-11-25 03:00:00 | ALERT | REF:Karachi-KHI5>DEL-SN16 batch B15
+2024-11-25 03:15:00 | TRANSFER | {"sku":"FACE-CRM","qty":3}
+2024-11-25 03:30:00 | BIN_MOVE | REF:Lahore-Cantt>NYC-Midtown batch B85
+2024-11-25 03:45:00 | INVENTORY_SYNC | خطا:负库存
+2024-11-25 04:00:00 | ALERT | خطا:负库存
+2024-11-25 04:15:00 | BIN_MOVE | REF:Karachi-KHI5>DEL-SN16 batch B40
+2024-11-25 04:30:00 | INVENTORY_SYNC | CRC mismatch @ line 200
+2024-11-25 04:45:00 | CYCLE_COUNT | CRC mismatch @ line 200
+2024-11-25 05:00:00 | OCR_UPLOAD | REF:NYC-Midtown>Lahore-Cantt batch B43
+2024-11-25 05:15:00 | ALERT | {"sku":"BIS-OATS","qty":-18}
+2024-11-25 05:30:00 | CYCLE_COUNT | {"sku":"BIS-OATS","qty":7}
+2024-11-25 05:45:00 | CYCLE_COUNT | CRC mismatch @ line 200
+2024-11-25 06:00:00 | CYCLE_COUNT | خطا:负库存
+2024-11-25 06:15:00 | OCR_UPLOAD | خطا:负库存
+2024-11-25 06:30:00 | ALERT | CRC mismatch @ line 200
+2024-11-25 06:45:00 | INVENTORY_SYNC | {"sku":"HUMMUS-PK","qty":49}
+2024-11-25 07:00:00 | INVENTORY_SYNC | CRC mismatch @ line 200
+2024-11-25 07:15:00 | BIN_MOVE | REF:Outlet_02>Karachi-KHI5 batch B46
+2024-11-25 07:30:00 | INVENTORY_SYNC | manual override by user anita
+2024-11-25 07:45:00 | CYCLE_COUNT | REF:Lahore-Cantt>STR-001 batch B47
+2024-11-25 08:00:00 | BIN_MOVE | خطا:负库存
+2024-11-25 08:15:00 | BIN_MOVE | manual override by user anita
+2024-11-25 08:30:00 | OCR_UPLOAD | {"sku":"LAYS-CRV","qty":-11}
+2024-11-25 08:45:00 | BIN_MOVE | REF:DEL-SN16>Lahore-Cantt batch B44
+2024-11-25 09:00:00 | BIN_MOVE | REF:Lahore-Cantt>DXB-Downtown batch B56
+2024-11-25 09:15:00 | ALERT | CRC mismatch @ line 200
+2024-11-25 09:30:00 | INVENTORY_SYNC | خطا:负库存
+2024-11-25 09:45:00 | TRANSFER | REF:DXB-Downtown>LHR-Flagship batch B78
+2024-11-25 10:00:00 | ALERT | {"sku":"SHMP-HERB","qty":13}
+2024-11-25 10:15:00 | INVENTORY_SYNC | REF:LHR-Flagship>DEL-SN16 batch B90
+2024-11-25 10:30:00 | TRANSFER | CRC mismatch @ line 200
+2024-11-25 10:45:00 | BIN_MOVE | {"sku":"BIS-OATS","qty":-8}
+2024-11-25 11:00:00 | OCR_UPLOAD | CRC mismatch @ line 200
+2024-11-25 11:15:00 | TRANSFER | CRC mismatch @ line 200

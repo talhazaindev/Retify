@@ -1,0 +1,1229 @@
+[
+  {
+    "crmId": "CRM0000",
+    "name": "张伟",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Lahore",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2023-06-30T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": "legacy-001",
+    "name": "Fátima",
+    "emails": "info@unknown",
+    "phones": "021-5423618",
+    "address": {
+      "city": "Lahore",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-09-17T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": null,
+    "name": "فاطمہ",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": null,
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-10-17T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "CRM0003",
+    "name": "Fatima",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": null,
+    "address": {
+      "city": "Dubai",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2022-08-06T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": "CRM0004",
+    "name": "فاطمہ",
+    "emails": [],
+    "phones": "021-5748440",
+    "address": {
+      "city": "Delhi",
+      "geo": null,
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2023-09-20T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "name": "فاطمہ",
+    "emails": [
+      "user5@mail.com"
+    ],
+    "phones": "021-5728986",
+    "address": {
+      "city": "Lahore",
+      "geo": null,
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2022-07-31T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-006",
+    "name": "Fatima",
+    "emails": [
+      "user6@mail.com"
+    ],
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Dubai",
+      "geo": null,
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-08-21T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "name": "Sara",
+    "emails": "info@unknown",
+    "phones": "not provided",
+    "address": {
+      "city": "Riyadh",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2022-11-23T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "name": "Fátima",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3",
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2024-08-12T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-009",
+    "name": "张伟",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "021-5561936",
+    "address": {
+      "city": "Lahore",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2023-01-18T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": "CRM0010",
+    "name": "张伟",
+    "emails": [
+      "user10@mail.com"
+    ],
+    "phones": null,
+    "address": {
+      "city": "Delhi",
+      "geo": "31.5,74.3",
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2024-08-09T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "CRM0011",
+    "name": "Alejandra",
+    "emails": [],
+    "phones": "021-5286526",
+    "address": {
+      "city": "Karachi",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2024-07-19T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0012",
+    "name": "Fátima",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Riyadh",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2023-05-05T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "name": "Fátima",
+    "emails": "info@unknown",
+    "phones": "021-5408486",
+    "address": {
+      "city": "Dubai",
+      "geo": null,
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-06-27T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": "legacy-014",
+    "name": "Md. Ali",
+    "emails": [
+      "user14@mail.com"
+    ],
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "São Paulo",
+      "geo": "31.5,74.3",
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2022-11-04T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "name": "Md Ali",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2022-06-15T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": null,
+    "name": "Fatima",
+    "emails": [
+      "user16@mail.com"
+    ],
+    "phones": null,
+    "address": {
+      "city": "Lahore",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-06-24T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "legacy-017",
+    "name": "Fatima",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "+92300299422",
+    "address": {
+      "city": "São Paulo",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2024-02-20T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": null,
+    "name": "Md Ali",
+    "emails": "info@unknown",
+    "phones": "021-5384880",
+    "address": {
+      "city": "Riyadh",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2023-08-22T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0019",
+    "name": "فاطمہ",
+    "emails": [],
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3",
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2022-10-03T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "name": "Sara",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-11-26T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-021",
+    "name": "Fatima",
+    "emails": [
+      "user21@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Lahore",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-09-03T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "legacy-022",
+    "name": "张伟",
+    "emails": "info@unknown",
+    "phones": null,
+    "address": {
+      "city": "Karachi",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2024-07-08T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "name": "Alejandra",
+    "emails": "info@unknown",
+    "phones": "021-5116041",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-09-19T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "legacy-024",
+    "name": "Md. Ali",
+    "emails": [
+      "user24@mail.com"
+    ],
+    "phones": null,
+    "address": {
+      "city": "São Paulo",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-11-30T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0025",
+    "name": "فاطمہ",
+    "emails": "info@unknown",
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Riyadh",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2024-09-04T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-026",
+    "name": "Sara",
+    "emails": [
+      "user26@mail.com"
+    ],
+    "phones": "021-5449788",
+    "address": {
+      "city": "Riyadh",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2024-02-15T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "name": "Md Ali",
+    "emails": [],
+    "phones": "+92300840777",
+    "address": {
+      "city": "São Paulo",
+      "geo": null,
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2024-04-17T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": "CRM0028",
+    "name": "张伟",
+    "emails": [
+      "user28@mail.com"
+    ],
+    "phones": "+92300746412",
+    "address": {
+      "city": "Lahore",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-05-09T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "CRM0029",
+    "name": "张伟",
+    "emails": "info@unknown",
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      },
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2023-11-03T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "legacy-030",
+    "name": "Md Ali",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Delhi",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2023-06-12T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "CRM0031",
+    "name": "Alejandra",
+    "emails": "info@unknown",
+    "phones": "not provided",
+    "address": {
+      "city": "São Paulo",
+      "geo": null,
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2024-02-27T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": null,
+    "name": "فاطمہ",
+    "emails": [
+      "user32@mail.com"
+    ],
+    "phones": "021-5956486",
+    "address": {
+      "city": "Karachi",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2024-07-18T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "CRM0033",
+    "name": "Fátima",
+    "emails": [
+      "user33@mail.com"
+    ],
+    "phones": null,
+    "address": {
+      "city": "Riyadh",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2022-09-11T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "name": "Sara",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Karachi",
+      "geo": null,
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2022-11-14T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "name": "Sara",
+    "emails": "info@unknown",
+    "phones": "+92300658335",
+    "address": {
+      "city": "Karachi",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-04-01T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0036",
+    "name": "Fatima",
+    "emails": "info@unknown",
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2022-11-02T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "CRM0037",
+    "name": "Fátima",
+    "emails": [],
+    "phones": "+92300239430",
+    "address": {
+      "city": "São Paulo",
+      "geo": "31.5,74.3",
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-04-29T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": null,
+    "name": "Md. Ali",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3",
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2022-07-07T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": null,
+    "name": "فاطمہ",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": null,
+    "address": {
+      "city": "São Paulo",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      },
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2022-07-14T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "legacy-040",
+    "name": "Fátima",
+    "emails": "info@unknown",
+    "phones": null,
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3",
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2024-07-24T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": null,
+    "name": "Fátima",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Karachi",
+      "geo": "31.5,74.3",
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2022-11-24T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "name": "فاطمہ",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "+92300652367",
+    "address": {
+      "city": "Riyadh",
+      "geo": "31.5,74.3",
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-09-30T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "CRM0043",
+    "name": "فاطمہ",
+    "emails": [],
+    "phones": "+92300249564",
+    "address": {
+      "city": "Lahore",
+      "geo": "31.5,74.3",
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2022-11-03T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "legacy-044",
+    "name": "Alejandra",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Riyadh",
+      "geo": null,
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2023-01-24T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "legacy-045",
+    "name": "Fátima",
+    "emails": [
+      "user45@mail.com"
+    ],
+    "phones": "021-5025166",
+    "address": {
+      "city": "Delhi",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      },
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-11-01T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "name": "Sara",
+    "emails": [
+      "user46@mail.com"
+    ],
+    "phones": "+92300215485",
+    "address": {
+      "city": "Dubai",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      },
+      "line2": "Phase 5 DHA"
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2023-02-05T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": null,
+    "name": "Alejandra",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Karachi",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2023-01-27T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-048",
+    "name": "فاطمہ",
+    "emails": [
+      "user48@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-07-28T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0049",
+    "name": "فاطمہ",
+    "emails": [],
+    "phones": null,
+    "address": {
+      "city": "Dubai",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      }
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-08-20T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": null,
+    "name": "Md Ali",
+    "emails": [],
+    "phones": null,
+    "address": {
+      "city": "Riyadh",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-05-01T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": null,
+    "name": "Md Ali",
+    "emails": "info@unknown",
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Lahore",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2023-10-22T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "name": "Md. Ali",
+    "emails": [],
+    "phones": null,
+    "address": {
+      "city": "Karachi",
+      "geo": "31.5,74.3",
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2024-08-31T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": "legacy-053",
+    "name": "Alejandra",
+    "emails": "info@unknown",
+    "phones": "not provided",
+    "address": {
+      "city": "Delhi",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2024-09-27T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "name": "Fátima",
+    "emails": [
+      "user54@mail.com"
+    ],
+    "phones": "021-5779677",
+    "address": {
+      "city": "São Paulo",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2023-07-04T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0055",
+    "name": "Fátima",
+    "emails": [
+      "user55@mail.com"
+    ],
+    "phones": "021-5033679",
+    "address": {
+      "city": "Riyadh",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2023-09-18T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": null,
+    "name": "Md. Ali",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2024-06-21T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "name": "فاطمہ",
+    "emails": "info@unknown",
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "São Paulo",
+      "geo": null,
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2022-07-03T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "name": "Alejandra",
+    "emails": [
+      "alias@mail.com",
+      "dupe@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Lahore",
+      "geo": "31.5,74.3",
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2024-05-14T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "CRM0059",
+    "name": "Fatima",
+    "emails": [
+      "user59@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Riyadh",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      },
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2024-09-08T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-060",
+    "name": "Md Ali",
+    "emails": [],
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Karachi",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2023-11-23T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0061",
+    "name": "张伟",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3",
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2022-11-29T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": null,
+    "name": "Fátima",
+    "emails": "info@unknown",
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Delhi",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "platinum",
+      "joined": "2024-01-04T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": null,
+    "name": "张伟",
+    "emails": [
+      "user63@mail.com"
+    ],
+    "phones": "+92300318964",
+    "address": {
+      "city": "Karachi",
+      "geo": null,
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2024-07-20T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  },
+  {
+    "crmId": "CRM0064",
+    "name": "Sara",
+    "emails": [
+      "user64@mail.com"
+    ],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "silver",
+      "joined": "2024-01-15T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-065",
+    "name": "Md. Ali",
+    "emails": [],
+    "phones": "021-5969052",
+    "address": {
+      "city": "Lahore",
+      "geo": null
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2024-09-17T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "name": "Sara",
+    "emails": [],
+    "phones": "not provided",
+    "address": {
+      "city": "Dubai",
+      "geo": "31.5,74.3",
+      "line2": ""
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2023-05-28T15:30:00"
+    },
+    "rawNotes": "prefers اردو messaging"
+  },
+  {
+    "crmId": "CRM0067",
+    "name": "Fatima",
+    "emails": "info@unknown",
+    "phones": [
+      "092-21-3322",
+      "011-8282"
+    ],
+    "address": {
+      "city": "Delhi",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "سونا",
+      "joined": "2024-08-14T15:30:00"
+    },
+    "rawNotes": "migrated from ERP contact"
+  },
+  {
+    "crmId": null,
+    "name": "Sara",
+    "emails": [
+      "user68@mail.com"
+    ],
+    "phones": "+92300189991",
+    "address": {
+      "city": "Delhi",
+      "geo": {
+        "lat": 24.9,
+        "lng": 67.1
+      },
+      "line2": "Sector 9"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-09-12T15:30:00"
+    },
+    "rawNotes": "Duplicate? see CRM0012"
+  },
+  {
+    "crmId": "legacy-069",
+    "name": "فاطمہ",
+    "emails": "info@unknown",
+    "phones": "021-5040141",
+    "address": {
+      "city": "Delhi",
+      "geo": "31.5,74.3"
+    },
+    "loyalty": {
+      "tier": "gold",
+      "joined": "2023-12-05T15:30:00"
+    },
+    "rawNotes": "CSR typed from OCR slip"
+  }
+]

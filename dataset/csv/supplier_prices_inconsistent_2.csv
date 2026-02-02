@@ -1,0 +1,81 @@
+Supplier;supplier_code;SKU;sku_name;unit_cost;currency;MOQ;lead_time;valid_from;tax_notes
+Nippon Beauty;NIP-92;LAYS-CRV;Crisps Paprika 52g;PKR 55.79;AED;~30;7;17-09-2024;FOB only
+Punjab Snacks Co;PUN-61;SHMP-HERB;Herbal Shampoo 300ml;18.98;EUR;مانگ 20;ten;05-08-2024;FOB only
+United Staples;UNI-37;SUGAR-1KG;糖 1公斤 white sugar;25.88;PKR;~30;5;16-08-2024;see pdf pg2
+Gulf Beverages LLC;GUL-43;BIS-OATS;Biscuit Avena;44.58;AED;~30;15;12-09-2024;includes VAT
+Punjab Snacks Co;PUN-96;TEA-MASALA;चाय मसाला tea blend;73.9;USD;48;5;27-10-2024;handwritten upd.
+Riyadh Traders;RIY-59;FACE-CRM;Crème Visage Hydrate;49.73;PKR;60;不可定;19-09-2024;值日 inspector
+Punjab Snacks Co;PUN-33;HUMMUS-PK;Hummus Spread 200g;68.15;EUR;12;15;09-11-2024;FOB only
+Andes Organics;AND-62;BIS-OATS;36.17;AED;12;ten;23-11-2024;FOB only
+Punjab Snacks Co;PUN-68;BIS-OATS;Biscuit Avena;USD 46.23;USD;48;ten;13-08-2024;handwritten upd.
+Punjab Snacks Co;PUN-64;LAYS-CRV;Crisps Paprika 52g;60200 PKR;AED;case/15;5;30-09-2024;handwritten upd.
+Gulf Beverages LLC;GUL-40;SUGAR-1KG;糖 1公斤 white sugar;65.8;PKR;مانگ 20;ten;07-09-2024;💥 urgent restock
+Punjab Snacks Co;PUN-17;HUMMUS-PK;Hummus Spread 200g;44920 PKR;AED;مانگ 20;10;20-10-2024;see pdf pg2
+United Staples;UNI-22;SHMP-HERB;Herbal Shampoo 300ml;77.21;PKR;48;不可定;10-11-2024;值日 inspector
+Punjab Snacks Co;PUN-96;FACE-CRM;Crème Visage Hydrate;41710 PKR;USD;60;15;30-09-2024;includes VAT
+United Staples;UNI-57;BIS-OATS;Biscuit Avena;76270 PKR;EUR;case/15;不可定;15-11-2024;值日 inspector
+Gulf Beverages LLC;GUL-78;FACE-CRM;Crème Visage Hydrate;21340 PKR;AED;48;10;12-08-2024;handwritten upd.
+Andes Organics;AND-53;COLA-500;Cola Classic 500ml;8.45;EUR;12;5;31-07-2024;FOB only
+Andes Organics;AND-35;SHMP-HERB;71.16;AED;48;5;04-09-2024;handwritten upd.;alt_uom=pack
+United Staples;UNI-49;SUGAR-1KG;糖 1公斤 white sugar;USD 37.19;PKR;12;7;26-09-2024;includes VAT
+Andes Organics;AND-11;COLA-500;Cola Classic 500ml;57.17;USD;60;不可定;10-11-2024;💥 urgent restock
+Gulf Beverages LLC;GUL-23;Hummus Spread 200g;32.57;PKR;case/15;7;05-09-2024;值日 inspector
+Punjab Snacks Co;PUN-66;Hummus Spread 200g;59180 PKR;PKR;60;ten;31-08-2024;💥 urgent restock
+Gulf Beverages LLC;GUL-85;FACE-CRM;Crème Visage Hydrate;31.37;PKR;24;10;05-09-2024;includes VAT
+Riyadh Traders;RIY-46;COLA-500;Cola Classic 500ml;68.59;EUR;~30;ten;22-09-2024;FOB only;alt_uom=pack
+Punjab Snacks Co;PUN-73;FACE-CRM;Crème Visage Hydrate;13.46;PKR;~30;5;11-10-2024;handwritten upd.
+Andes Organics;AND-56;SHMP-HERB;Herbal Shampoo 300ml;62.2;AED;12;ten;18-11-2024;includes VAT
+Andes Organics;AND-74;TEA-MASALA;चाय मसाला tea blend;52.14;PKR;مانگ 20;15;16-11-2024;值日 inspector
+Riyadh Traders;RIY-36;SHMP-HERB;Herbal Shampoo 300ml;45.23;USD;case/15;不可定;31-08-2024;值日 inspector
+Punjab Snacks Co;PUN-17;SUGAR-1KG;11.47;PKR;~30;5;18-10-2024;值日 inspector
+Punjab Snacks Co;PUN-73;HUMMUS-PK;Hummus Spread 200g;44.23;AED;24;10;10-11-2024;值日 inspector
+Gulf Beverages LLC;GUL-52;FACE-CRM;Crème Visage Hydrate;USD 25.4;USD;60;15;22-09-2024;handwritten upd.
+Nippon Beauty;NIP-30;चाय मसाला tea blend;63.0;USD;12;7;24-08-2024;see pdf pg2
+Andes Organics;AND-56;FACE-CRM;Crème Visage Hydrate;USD 74.02;EUR;~30;不可定;24-08-2024;值日 inspector
+United Staples;UNI-50;TEA-MASALA;चाय मसाला tea blend;66950 PKR;USD;مانگ 20;5;04-11-2024;FOB only;alt_uom=pack
+Andes Organics;AND-46;TEA-MASALA;चाय मसाला tea blend;29550 PKR;PKR;24;10;15-09-2024;handwritten upd.
+Andes Organics;AND-35;SUGAR-1KG;糖 1公斤 white sugar;16290 PKR;USD;~30;10;06-09-2024;值日 inspector;alt_uom=pack
+United Staples;UNI-58;TEA-MASALA;12800 PKR;AED;60;5;08-11-2024;值日 inspector
+Riyadh Traders;RIY-62;HUMMUS-PK;Hummus Spread 200g;39.38;USD;~30;7;06-09-2024;💥 urgent restock;alt_uom=pack
+United Staples;UNI-26;SUGAR-1KG;糖 1公斤 white sugar;26.88;AED;60;不可定;12-08-2024;值日 inspector
+Gulf Beverages LLC;GUL-35;SHMP-HERB;Herbal Shampoo 300ml;63500 PKR;EUR;24;15;28-09-2024;handwritten upd.
+Punjab Snacks Co;PUN-67;TEA-MASALA;चाय मसाला tea blend;39750 PKR;USD;case/15;不可定;19-10-2024;值日 inspector
+Punjab Snacks Co;PUN-21;SUGAR-1KG;糖 1公斤 white sugar;77630 PKR;USD;48;10;14-08-2024;FOB only
+Riyadh Traders;RIY-80;SUGAR-1KG;糖 1公斤 white sugar;PKR 12.1;PKR;12;5;19-11-2024;FOB only
+United Staples;UNI-90;LAYS-CRV;Crisps Paprika 52g;48.67;EUR;12;5;01-11-2024;值日 inspector
+Nippon Beauty;NIP-25;COLA-500;Cola Classic 500ml;EUR 75.67;USD;case/15;不可定;07-10-2024;💥 urgent restock
+Nippon Beauty;NIP-37;SHMP-HERB;Herbal Shampoo 300ml;25620 PKR;AED;~30;ten;09-09-2024;FOB only
+Andes Organics;AND-17;LAYS-CRV;Crisps Paprika 52g;PKR 25.98;USD;مانگ 20;ten;26-10-2024;值日 inspector
+Nippon Beauty;NIP-71;BIS-OATS;Biscuit Avena;PKR;48;7;23-11-2024;handwritten upd.;alt_uom=pack
+Andes Organics;AND-77;HUMMUS-PK;Hummus Spread 200g;62.51;AED;12;7;03-09-2024;FOB only
+United Staples;UNI-17;SUGAR-1KG;糖 1公斤 white sugar;48.18;AED;case/15;7;04-11-2024;FOB only
+Riyadh Traders;RIY-13;HUMMUS-PK;Hummus Spread 200g;76.07;PKR;24;15;18-09-2024;handwritten upd.
+Punjab Snacks Co;PUN-87;SUGAR-1KG;糖 1公斤 white sugar;6.49;AED;~30;7;15-08-2024;FOB only
+Nippon Beauty;NIP-17;COLA-500;Cola Classic 500ml;16080 PKR;USD;12;ten;08-08-2024;handwritten upd.
+Andes Organics;AND-85;LAYS-CRV;Crisps Paprika 52g;30.24;EUR;مانگ 20;15;17-08-2024;值日 inspector
+Riyadh Traders;RIY-98;HUMMUS-PK;Hummus Spread 200g;21740 PKR;PKR;48;不可定;30-08-2024;handwritten upd.;alt_uom=pack
+United Staples;UNI-83;FACE-CRM;Crème Visage Hydrate;68.81;PKR;24;ten;17-10-2024;see pdf pg2
+Andes Organics;AND-28;HUMMUS-PK;Hummus Spread 200g;60.9;AED;24;不可定;05-08-2024;includes VAT
+Punjab Snacks Co;PUN-98;LAYS-CRV;Crisps Paprika 52g;31.29;EUR;12;15;01-10-2024;值日 inspector
+Andes Organics;AND-58;HUMMUS-PK;Hummus Spread 200g;EUR 45.95;PKR;case/15;ten;04-09-2024;值日 inspector;alt_uom=pack
+Gulf Beverages LLC;GUL-47;COLA-500;Cola Classic 500ml;28900 PKR;USD;24;15;06-11-2024;值日 inspector
+Gulf Beverages LLC;GUL-53;BIS-OATS;Biscuit Avena;57.84;USD;~30;15;06-11-2024;includes VAT
+Andes Organics;AND-99;चाय मसाला tea blend;54540 PKR;PKR;60;ten;17-09-2024;💥 urgent restock
+Nippon Beauty;NIP-94;BIS-OATS;Biscuit Avena;PKR 19.98;USD;مانگ 20;10;16-11-2024;💥 urgent restock
+Andes Organics;AND-94;TEA-MASALA;चाय मसाला tea blend;11840 PKR;USD;60;10;03-11-2024;💥 urgent restock
+Punjab Snacks Co;PUN-44;COLA-500;Cola Classic 500ml;16330 PKR;EUR;مانگ 20;10;15-08-2024;see pdf pg2
+Riyadh Traders;RIY-17;FACE-CRM;Crème Visage Hydrate;66.38;EUR;case/15;15;14-09-2024;FOB only
+United Staples;UNI-14;Herbal Shampoo 300ml;14020 PKR;PKR;24;7;15-08-2024;FOB only
+Andes Organics;AND-35;SHMP-HERB;Herbal Shampoo 300ml;67.56;EUR;case/15;5;15-11-2024;💥 urgent restock
+Riyadh Traders;RIY-68;COLA-500;Cola Classic 500ml;63.99;PKR;60;5;04-10-2024;FOB only
+Gulf Beverages LLC;GUL-23;LAYS-CRV;Crisps Paprika 52g;63.93;EUR;60;10;08-10-2024;值日 inspector
+Punjab Snacks Co;PUN-45;FACE-CRM;Crème Visage Hydrate;15.79;12;15;05-08-2024;handwritten upd.
+Nippon Beauty;NIP-12;HUMMUS-PK;Hummus Spread 200g;66300 PKR;PKR;60;不可定;31-08-2024;includes VAT
+Andes Organics;AND-51;TEA-MASALA;चाय मसाला tea blend;59660 PKR;EUR;60;7;02-08-2024;💥 urgent restock
+Gulf Beverages LLC;GUL-75;SHMP-HERB;Herbal Shampoo 300ml;9.92;USD;case/15;ten;06-08-2024;see pdf pg2
+Punjab Snacks Co;PUN-17;SUGAR-1KG;糖 1公斤 white sugar;AED 7.48;EUR;مانگ 20;7;22-10-2024;handwritten upd.
+Gulf Beverages LLC;GUL-97;COLA-500;Cola Classic 500ml;23.15;AED;case/15;15;12-09-2024;see pdf pg2
+Nippon Beauty;NIP-98;LAYS-CRV;Crisps Paprika 52g;26380 PKR;PKR;~30;7;09-08-2024;FOB only
+Andes Organics;AND-75;COLA-500;Cola Classic 500ml;69.85;USD;60;7;05-09-2024;FOB only
+Nippon Beauty;NIP-92;TEA-MASALA;चाय मसाला tea blend;36.79;EUR;48;7;28-09-2024;handwritten upd.;alt_uom=pack
+United Staples;UNI-57;TEA-MASALA;चाय मसाला tea blend;USD 27.39;AED;48;10;06-09-2024;handwritten upd.
